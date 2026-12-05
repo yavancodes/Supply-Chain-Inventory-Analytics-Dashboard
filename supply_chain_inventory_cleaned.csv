@@ -1,0 +1,501 @@
+Order_ID,Order_Date,Product_ID,Product_Name,Category,Supplier,Warehouse,Unit_Cost,Order_Quantity,Stock_On_Hand,Reorder_Level,Lead_Time_Days,Delivery_Date,Order_Status,Order_Value,Stock_Status,Delivery_Days_Calculated,Order_Month
+ORD0001,2025-09-13,P001,Laptop,Electronics,Central Distributors,Mumbai,465.39,86,104,38,15,2025-09-28,Delayed,40023.54,Stock Sufficient,15,2025-09
+ORD0002,2025-09-09,P008,Pen Set,Stationery,Delta Wholesale,Mumbai,314.74,13,252,63,16,2025-09-25,Delayed,4091.62,Stock Sufficient,16,2025-09
+ORD0003,2025-08-01,P008,Pen Set,Stationery,Everest Supply,Mumbai,178.62,44,50,79,10,2025-08-11,Delivered,7859.28,Reorder Required,10,2025-08
+ORD0004,2025-10-01,P009,Water Bottle,Accessories,Delta Wholesale,Nagpur,256.26,76,38,117,7,2025-10-08,In Transit,19475.76,Reorder Required,7,2025-10
+ORD0005,2025-09-14,P007,Notebook Pack,Stationery,Alpha Suppliers,Pune,66.72,47,275,43,17,2025-10-01,Delivered,3135.84,Stock Sufficient,17,2025-09
+ORD0006,2025-09-03,P010,Backpack,Accessories,Everest Supply,Mumbai,265.98,33,42,72,9,2025-09-12,Delivered,8777.34,Reorder Required,9,2025-09
+ORD0007,2025-02-12,P005,Office Chair,Furniture,Central Distributors,Pune,448.59,23,470,69,15,2025-02-27,In Transit,10317.57,Stock Sufficient,15,2025-02
+ORD0008,2025-08-20,P007,Notebook Pack,Stationery,Bright Trading,Delhi,530.91,83,421,64,3,2025-08-23,Delivered,44065.53,Stock Sufficient,3,2025-08
+ORD0009,2025-08-14,P003,Keyboard,Electronics,Alpha Suppliers,Bengaluru,44.49,20,399,100,14,2025-08-28,Delivered,889.8,Stock Sufficient,14,2025-08
+ORD0010,2025-08-21,P005,Office Chair,Furniture,Delta Wholesale,Mumbai,386.93,46,23,42,7,2025-08-28,Delivered,17798.78,Reorder Required,7,2025-08
+ORD0011,2025-08-09,P005,Office Chair,Furniture,Central Distributors,Bengaluru,506.65,56,289,87,15,2025-08-24,Delivered,28372.4,Stock Sufficient,15,2025-08
+ORD0012,2025-07-04,P001,Laptop,Electronics,Bright Trading,Delhi,306.4,4,491,49,17,2025-07-21,Delivered,1225.6,Stock Sufficient,17,2025-07
+ORD0013,2025-10-09,P010,Backpack,Accessories,Bright Trading,Bengaluru,211.64,6,459,56,2,2025-10-11,Delivered,1269.84,Stock Sufficient,2,2025-10
+ORD0014,2025-07-03,P002,Wireless Mouse,Electronics,Delta Wholesale,Bengaluru,287.9,66,211,103,12,2025-07-15,Delivered,19001.4,Stock Sufficient,12,2025-07
+ORD0015,2025-01-08,P004,Monitor,Electronics,Alpha Suppliers,Delhi,321.75,72,359,44,4,2025-01-12,Delivered,23166.0,Stock Sufficient,4,2025-01
+ORD0016,2025-02-20,P010,Backpack,Accessories,Delta Wholesale,Mumbai,272.42,45,123,57,11,2025-03-03,Delivered,12258.9,Stock Sufficient,11,2025-02
+ORD0017,2025-04-30,P007,Notebook Pack,Stationery,Alpha Suppliers,Pune,626.76,12,186,111,21,2025-05-21,Delivered,7521.12,Stock Sufficient,21,2025-04
+ORD0018,2025-03-29,P005,Office Chair,Furniture,Everest Supply,Pune,477.3,78,395,70,17,2025-04-15,Delivered,37229.4,Stock Sufficient,17,2025-03
+ORD0019,2025-02-01,P001,Laptop,Electronics,Everest Supply,Nagpur,163.44,46,362,57,10,2025-02-11,Delivered,7518.24,Stock Sufficient,10,2025-02
+ORD0020,2025-02-28,P006,Desk,Furniture,Everest Supply,Nagpur,478.87,76,333,68,11,2025-03-11,Delivered,36394.12,Stock Sufficient,11,2025-02
+ORD0021,2025-07-12,P002,Wireless Mouse,Electronics,Delta Wholesale,Delhi,293.64,9,394,33,3,2025-07-15,Delivered,2642.76,Stock Sufficient,3,2025-07
+ORD0022,2025-04-19,P002,Wireless Mouse,Electronics,Alpha Suppliers,Delhi,398.46,11,397,45,15,2025-05-04,Delayed,4383.06,Stock Sufficient,15,2025-04
+ORD0023,2025-07-11,P010,Backpack,Accessories,Bright Trading,Delhi,53.91,59,79,116,10,2025-07-21,Delivered,3180.69,Reorder Required,10,2025-07
+ORD0024,2025-09-16,P005,Office Chair,Furniture,Alpha Suppliers,Pune,339.33,49,223,114,3,2025-09-19,Delivered,16627.17,Stock Sufficient,3,2025-09
+ORD0025,2025-06-06,P006,Desk,Furniture,Bright Trading,Bengaluru,357.61,33,425,69,18,2025-06-24,Delivered,11801.13,Stock Sufficient,18,2025-06
+ORD0026,2025-09-30,P004,Monitor,Electronics,Everest Supply,Mumbai,377.96,14,161,39,2,2025-10-02,Delivered,5291.44,Stock Sufficient,2,2025-09
+ORD0027,2025-04-03,P002,Wireless Mouse,Electronics,Delta Wholesale,Delhi,508.87,72,163,39,6,2025-04-09,In Transit,36638.64,Stock Sufficient,6,2025-04
+ORD0028,2025-03-17,P010,Backpack,Accessories,Alpha Suppliers,Nagpur,266.26,55,158,104,6,2025-03-23,In Transit,14644.3,Stock Sufficient,6,2025-03
+ORD0029,2025-04-15,P010,Backpack,Accessories,Everest Supply,Delhi,354.18,29,453,53,6,2025-04-21,Delayed,10271.22,Stock Sufficient,6,2025-04
+ORD0030,2025-02-24,P002,Wireless Mouse,Electronics,Alpha Suppliers,Pune,645.35,44,80,110,12,2025-03-08,Delivered,28395.4,Reorder Required,12,2025-02
+ORD0031,2025-10-21,P009,Water Bottle,Accessories,Everest Supply,Nagpur,232.72,52,15,99,6,2025-10-27,Delivered,12101.44,Reorder Required,6,2025-10
+ORD0032,2025-05-04,P005,Office Chair,Furniture,Alpha Suppliers,Delhi,200.1,74,7,114,19,2025-05-23,Delivered,14807.4,Reorder Required,19,2025-05
+ORD0033,2025-02-10,P001,Laptop,Electronics,Everest Supply,Bengaluru,149.35,16,186,83,3,2025-02-13,In Transit,2389.6,Stock Sufficient,3,2025-02
+ORD0034,2025-03-06,P001,Laptop,Electronics,Bright Trading,Bengaluru,632.81,77,252,75,7,2025-03-13,Delivered,48726.37,Stock Sufficient,7,2025-03
+ORD0035,2025-01-05,P010,Backpack,Accessories,Bright Trading,Pune,453.37,14,484,40,5,2025-01-10,Delivered,6347.18,Stock Sufficient,5,2025-01
+ORD0036,2025-08-18,P010,Backpack,Accessories,Central Distributors,Mumbai,530.52,20,17,94,17,2025-09-04,Delivered,10610.4,Reorder Required,17,2025-08
+ORD0037,2025-02-13,P009,Water Bottle,Accessories,Alpha Suppliers,Mumbai,282.52,92,486,57,10,2025-02-23,Delivered,25991.84,Stock Sufficient,10,2025-02
+ORD0038,2025-08-07,P006,Desk,Furniture,Everest Supply,Mumbai,604.13,29,252,32,8,2025-08-15,Delivered,17519.77,Stock Sufficient,8,2025-08
+ORD0039,2025-07-29,P002,Wireless Mouse,Electronics,Alpha Suppliers,Delhi,295.66,14,8,116,18,2025-08-16,Delivered,4139.24,Reorder Required,18,2025-07
+ORD0040,2025-11-04,P002,Wireless Mouse,Electronics,Everest Supply,Mumbai,518.71,47,424,31,16,2025-11-20,Delivered,24379.37,Stock Sufficient,16,2025-11
+ORD0041,2025-10-01,P003,Keyboard,Electronics,Delta Wholesale,Mumbai,363.77,24,383,84,7,2025-10-08,In Transit,8730.48,Stock Sufficient,7,2025-10
+ORD0042,2025-07-19,P008,Pen Set,Stationery,Central Distributors,Nagpur,299.79,38,61,88,7,2025-07-26,In Transit,11392.02,Reorder Required,7,2025-07
+ORD0043,2025-05-30,P003,Keyboard,Electronics,Bright Trading,Pune,495.07,24,421,103,12,2025-06-11,Delivered,11881.68,Stock Sufficient,12,2025-05
+ORD0044,2025-01-22,P009,Water Bottle,Accessories,Central Distributors,Pune,543.05,15,162,57,11,2025-02-02,Delivered,8145.75,Stock Sufficient,11,2025-01
+ORD0045,2025-10-31,P010,Backpack,Accessories,Alpha Suppliers,Nagpur,133.7,29,230,40,13,2025-11-13,Delivered,3877.3,Stock Sufficient,13,2025-10
+ORD0046,2025-01-19,P008,Pen Set,Stationery,Alpha Suppliers,Bengaluru,400.6,6,260,91,5,2025-01-24,Delivered,2403.6,Stock Sufficient,5,2025-01
+ORD0047,2025-04-15,P009,Water Bottle,Accessories,Central Distributors,Delhi,559.19,87,270,33,21,2025-05-06,Delivered,48649.53,Stock Sufficient,21,2025-04
+ORD0048,2025-03-20,P009,Water Bottle,Accessories,Bright Trading,Delhi,293.92,57,144,34,6,2025-03-26,Delivered,16753.44,Stock Sufficient,6,2025-03
+ORD0049,2025-06-22,P010,Backpack,Accessories,Alpha Suppliers,Nagpur,71.7,83,205,113,19,2025-07-11,Delivered,5951.1,Stock Sufficient,19,2025-06
+ORD0050,2025-10-06,P009,Water Bottle,Accessories,Everest Supply,Pune,529.24,97,291,100,18,2025-10-24,Delivered,51336.28,Stock Sufficient,18,2025-10
+ORD0051,2025-09-15,P007,Notebook Pack,Stationery,Alpha Suppliers,Bengaluru,353.68,54,483,107,16,2025-10-01,Delivered,19098.72,Stock Sufficient,16,2025-09
+ORD0052,2025-05-08,P008,Pen Set,Stationery,Delta Wholesale,Pune,125.26,27,219,73,15,2025-05-23,Delivered,3382.02,Stock Sufficient,15,2025-05
+ORD0053,2025-03-18,P007,Notebook Pack,Stationery,Bright Trading,Mumbai,239.77,37,219,64,8,2025-03-26,Delivered,8871.49,Stock Sufficient,8,2025-03
+ORD0054,2025-04-08,P003,Keyboard,Electronics,Everest Supply,Delhi,333.36,91,386,59,17,2025-04-25,Delivered,30335.76,Stock Sufficient,17,2025-04
+ORD0055,2025-10-08,P010,Backpack,Accessories,Delta Wholesale,Pune,364.96,80,384,86,11,2025-10-19,Delivered,29196.8,Stock Sufficient,11,2025-10
+ORD0056,2025-08-31,P002,Wireless Mouse,Electronics,Bright Trading,Mumbai,565.04,69,459,41,2,2025-09-02,Delivered,38987.76,Stock Sufficient,2,2025-08
+ORD0057,2025-02-01,P007,Notebook Pack,Stationery,Delta Wholesale,Mumbai,610.92,9,363,42,14,2025-02-15,Delayed,5498.28,Stock Sufficient,14,2025-02
+ORD0058,2025-09-22,P002,Wireless Mouse,Electronics,Central Distributors,Mumbai,525.02,78,466,115,10,2025-10-02,Delivered,40951.56,Stock Sufficient,10,2025-09
+ORD0059,2025-07-14,P008,Pen Set,Stationery,Alpha Suppliers,Mumbai,144.49,62,69,80,3,2025-07-17,Delivered,8958.38,Reorder Required,3,2025-07
+ORD0060,2025-06-03,P005,Office Chair,Furniture,Central Distributors,Delhi,527.54,76,261,74,15,2025-06-18,Delivered,40093.04,Stock Sufficient,15,2025-06
+ORD0061,2025-11-04,P002,Wireless Mouse,Electronics,Alpha Suppliers,Delhi,93.5,12,246,89,18,2025-11-22,Delivered,1122.0,Stock Sufficient,18,2025-11
+ORD0062,2025-09-13,P010,Backpack,Accessories,Delta Wholesale,Delhi,588.0,34,409,98,6,2025-09-19,Delivered,19992.0,Stock Sufficient,6,2025-09
+ORD0063,2025-05-01,P008,Pen Set,Stationery,Bright Trading,Pune,130.15,16,47,114,12,2025-05-13,Delivered,2082.4,Reorder Required,12,2025-05
+ORD0064,2025-05-07,P008,Pen Set,Stationery,Delta Wholesale,Nagpur,611.05,55,183,100,4,2025-05-11,Delivered,33607.75,Stock Sufficient,4,2025-05
+ORD0065,2025-05-05,P002,Wireless Mouse,Electronics,Everest Supply,Nagpur,620.23,72,214,40,15,2025-05-20,In Transit,44656.56,Stock Sufficient,15,2025-05
+ORD0066,2025-07-30,P009,Water Bottle,Accessories,Alpha Suppliers,Mumbai,458.52,59,274,31,4,2025-08-03,Delivered,27052.68,Stock Sufficient,4,2025-07
+ORD0067,2025-09-30,P008,Pen Set,Stationery,Bright Trading,Bengaluru,309.81,46,10,57,10,2025-10-10,In Transit,14251.26,Reorder Required,10,2025-09
+ORD0068,2025-09-15,P008,Pen Set,Stationery,Alpha Suppliers,Pune,576.31,99,343,55,12,2025-09-27,In Transit,57054.69,Stock Sufficient,12,2025-09
+ORD0069,2025-02-05,P001,Laptop,Electronics,Everest Supply,Nagpur,436.58,66,313,38,15,2025-02-20,In Transit,28814.28,Stock Sufficient,15,2025-02
+ORD0070,2025-01-10,P009,Water Bottle,Accessories,Bright Trading,Mumbai,513.83,15,405,47,6,2025-01-16,In Transit,7707.45,Stock Sufficient,6,2025-01
+ORD0071,2025-08-05,P003,Keyboard,Electronics,Alpha Suppliers,Nagpur,71.51,1,410,84,20,2025-08-25,In Transit,71.51,Stock Sufficient,20,2025-08
+ORD0072,2025-03-20,P010,Backpack,Accessories,Everest Supply,Pune,528.59,6,484,113,7,2025-03-27,In Transit,3171.54,Stock Sufficient,7,2025-03
+ORD0073,2025-08-19,P009,Water Bottle,Accessories,Everest Supply,Mumbai,163.09,4,61,41,18,2025-09-06,Delivered,652.36,Stock Sufficient,18,2025-08
+ORD0074,2025-09-03,P006,Desk,Furniture,Delta Wholesale,Nagpur,134.68,85,407,96,12,2025-09-15,Delivered,11447.8,Stock Sufficient,12,2025-09
+ORD0075,2025-03-31,P001,Laptop,Electronics,Delta Wholesale,Mumbai,413.04,98,257,34,3,2025-04-03,Delivered,40477.92,Stock Sufficient,3,2025-03
+ORD0076,2025-01-14,P001,Laptop,Electronics,Everest Supply,Mumbai,145.61,71,188,38,6,2025-01-20,Delivered,10338.31,Stock Sufficient,6,2025-01
+ORD0077,2025-11-20,P004,Monitor,Electronics,Central Distributors,Mumbai,428.21,78,436,81,13,2025-12-03,Delivered,33400.38,Stock Sufficient,13,2025-11
+ORD0078,2025-11-09,P003,Keyboard,Electronics,Bright Trading,Mumbai,466.86,58,132,88,12,2025-11-21,Delayed,27077.88,Stock Sufficient,12,2025-11
+ORD0079,2025-02-18,P002,Wireless Mouse,Electronics,Central Distributors,Delhi,329.24,40,69,40,11,2025-03-01,Delivered,13169.6,Stock Sufficient,11,2025-02
+ORD0080,2025-04-02,P010,Backpack,Accessories,Bright Trading,Delhi,412.7,43,203,87,3,2025-04-05,Delivered,17746.1,Stock Sufficient,3,2025-04
+ORD0081,2025-05-15,P002,Wireless Mouse,Electronics,Bright Trading,Bengaluru,233.39,59,460,33,18,2025-06-02,Delivered,13770.01,Stock Sufficient,18,2025-05
+ORD0082,2025-06-06,P005,Office Chair,Furniture,Bright Trading,Nagpur,385.12,57,296,93,4,2025-06-10,Delivered,21951.84,Stock Sufficient,4,2025-06
+ORD0083,2025-08-04,P006,Desk,Furniture,Bright Trading,Pune,374.98,78,102,68,14,2025-08-18,Delivered,29248.44,Stock Sufficient,14,2025-08
+ORD0084,2025-04-30,P006,Desk,Furniture,Central Distributors,Bengaluru,580.71,73,68,112,21,2025-05-21,Delivered,42391.83,Reorder Required,21,2025-04
+ORD0085,2025-06-21,P008,Pen Set,Stationery,Delta Wholesale,Pune,550.8,32,195,74,7,2025-06-28,Delivered,17625.6,Stock Sufficient,7,2025-06
+ORD0086,2025-01-24,P001,Laptop,Electronics,Everest Supply,Bengaluru,211.17,6,284,60,19,2025-02-12,Delivered,1267.02,Stock Sufficient,19,2025-01
+ORD0087,2025-04-14,P008,Pen Set,Stationery,Delta Wholesale,Bengaluru,544.58,2,354,107,3,2025-04-17,Delivered,1089.16,Stock Sufficient,3,2025-04
+ORD0088,2025-02-20,P008,Pen Set,Stationery,Delta Wholesale,Delhi,262.6,12,253,116,6,2025-02-26,Delayed,3151.2,Stock Sufficient,6,2025-02
+ORD0089,2025-09-12,P005,Office Chair,Furniture,Bright Trading,Delhi,470.3,69,377,64,10,2025-09-22,Delivered,32450.7,Stock Sufficient,10,2025-09
+ORD0090,2025-01-04,P004,Monitor,Electronics,Bright Trading,Delhi,139.89,52,357,44,15,2025-01-19,In Transit,7274.28,Stock Sufficient,15,2025-01
+ORD0091,2025-11-23,P010,Backpack,Accessories,Central Distributors,Pune,644.1,84,327,42,21,2025-12-14,Delivered,54104.4,Stock Sufficient,21,2025-11
+ORD0092,2025-05-10,P009,Water Bottle,Accessories,Alpha Suppliers,Bengaluru,304.61,75,242,72,8,2025-05-18,Delivered,22845.75,Stock Sufficient,8,2025-05
+ORD0093,2025-03-01,P004,Monitor,Electronics,Everest Supply,Bengaluru,182.04,5,100,56,6,2025-03-07,Delivered,910.2,Stock Sufficient,6,2025-03
+ORD0094,2025-07-13,P010,Backpack,Accessories,Central Distributors,Nagpur,188.64,9,421,105,16,2025-07-29,Delivered,1697.76,Stock Sufficient,16,2025-07
+ORD0095,2025-08-03,P006,Desk,Furniture,Delta Wholesale,Delhi,75.45,76,363,62,10,2025-08-13,Delivered,5734.2,Stock Sufficient,10,2025-08
+ORD0096,2025-04-22,P009,Water Bottle,Accessories,Everest Supply,Pune,508.86,48,346,106,20,2025-05-12,Delivered,24425.28,Stock Sufficient,20,2025-04
+ORD0097,2025-10-28,P005,Office Chair,Furniture,Central Distributors,Nagpur,247.76,85,293,74,8,2025-11-05,Delivered,21059.6,Stock Sufficient,8,2025-10
+ORD0098,2025-02-04,P006,Desk,Furniture,Bright Trading,Bengaluru,424.81,91,198,45,2,2025-02-06,Delivered,38657.71,Stock Sufficient,2,2025-02
+ORD0099,2025-03-05,P004,Monitor,Electronics,Alpha Suppliers,Delhi,313.41,92,213,57,7,2025-03-12,Delivered,28833.72,Stock Sufficient,7,2025-03
+ORD0100,2025-01-03,P006,Desk,Furniture,Bright Trading,Nagpur,426.6,70,358,118,10,2025-01-13,Delivered,29862.0,Stock Sufficient,10,2025-01
+ORD0101,2025-06-07,P009,Water Bottle,Accessories,Delta Wholesale,Delhi,479.62,90,145,116,21,2025-06-28,In Transit,43165.8,Stock Sufficient,21,2025-06
+ORD0102,2025-10-14,P005,Office Chair,Furniture,Alpha Suppliers,Mumbai,308.45,73,326,79,3,2025-10-17,Delivered,22516.85,Stock Sufficient,3,2025-10
+ORD0103,2025-11-17,P005,Office Chair,Furniture,Everest Supply,Nagpur,487.59,29,485,97,4,2025-11-21,Delivered,14140.11,Stock Sufficient,4,2025-11
+ORD0104,2025-02-10,P001,Laptop,Electronics,Alpha Suppliers,Mumbai,338.72,77,438,118,7,2025-02-17,Delivered,26081.44,Stock Sufficient,7,2025-02
+ORD0105,2025-11-19,P004,Monitor,Electronics,Central Distributors,Nagpur,91.74,79,114,79,6,2025-11-25,In Transit,7247.46,Stock Sufficient,6,2025-11
+ORD0106,2025-11-02,P003,Keyboard,Electronics,Everest Supply,Pune,267.35,4,476,34,10,2025-11-12,Delivered,1069.4,Stock Sufficient,10,2025-11
+ORD0107,2025-08-11,P010,Backpack,Accessories,Delta Wholesale,Delhi,567.93,77,371,96,17,2025-08-28,In Transit,43730.61,Stock Sufficient,17,2025-08
+ORD0108,2025-01-17,P004,Monitor,Electronics,Bright Trading,Nagpur,563.46,62,224,30,20,2025-02-06,Delivered,34934.52,Stock Sufficient,20,2025-01
+ORD0109,2025-08-12,P003,Keyboard,Electronics,Alpha Suppliers,Delhi,586.34,40,307,90,12,2025-08-24,Delivered,23453.6,Stock Sufficient,12,2025-08
+ORD0110,2025-10-09,P005,Office Chair,Furniture,Bright Trading,Delhi,222.36,85,356,83,12,2025-10-21,Delivered,18900.6,Stock Sufficient,12,2025-10
+ORD0111,2025-04-01,P002,Wireless Mouse,Electronics,Everest Supply,Bengaluru,91.74,19,339,60,12,2025-04-13,Delivered,1743.06,Stock Sufficient,12,2025-04
+ORD0112,2025-09-24,P005,Office Chair,Furniture,Everest Supply,Delhi,288.84,30,269,42,12,2025-10-06,Delivered,8665.2,Stock Sufficient,12,2025-09
+ORD0113,2025-11-26,P002,Wireless Mouse,Electronics,Delta Wholesale,Delhi,279.35,59,250,112,19,2025-12-15,Delivered,16481.65,Stock Sufficient,19,2025-11
+ORD0114,2025-02-14,P004,Monitor,Electronics,Bright Trading,Nagpur,163.21,7,279,31,4,2025-02-18,Delivered,1142.47,Stock Sufficient,4,2025-02
+ORD0115,2025-07-29,P010,Backpack,Accessories,Bright Trading,Mumbai,625.12,42,481,97,19,2025-08-17,Delivered,26255.04,Stock Sufficient,19,2025-07
+ORD0116,2025-04-04,P010,Backpack,Accessories,Everest Supply,Pune,238.46,24,445,111,8,2025-04-12,Delivered,5723.04,Stock Sufficient,8,2025-04
+ORD0117,2025-09-02,P010,Backpack,Accessories,Central Distributors,Delhi,222.62,65,428,51,6,2025-09-08,Delivered,14470.3,Stock Sufficient,6,2025-09
+ORD0118,2025-02-21,P002,Wireless Mouse,Electronics,Everest Supply,Nagpur,382.51,29,129,101,8,2025-03-01,In Transit,11092.79,Stock Sufficient,8,2025-02
+ORD0119,2025-05-25,P007,Notebook Pack,Stationery,Central Distributors,Bengaluru,451.5,99,131,103,19,2025-06-13,In Transit,44698.5,Stock Sufficient,19,2025-05
+ORD0120,2025-09-17,P003,Keyboard,Electronics,Alpha Suppliers,Nagpur,102.16,56,216,88,11,2025-09-28,Delayed,5720.96,Stock Sufficient,11,2025-09
+ORD0121,2025-06-19,P008,Pen Set,Stationery,Central Distributors,Nagpur,625.46,4,370,39,20,2025-07-09,Delivered,2501.84,Stock Sufficient,20,2025-06
+ORD0122,2025-03-23,P001,Laptop,Electronics,Alpha Suppliers,Bengaluru,354.81,46,396,58,13,2025-04-05,Delivered,16321.26,Stock Sufficient,13,2025-03
+ORD0123,2025-02-06,P009,Water Bottle,Accessories,Bright Trading,Delhi,465.9,6,227,48,14,2025-02-20,Delivered,2795.4,Stock Sufficient,14,2025-02
+ORD0124,2025-05-11,P005,Office Chair,Furniture,Central Distributors,Nagpur,108.36,1,210,107,6,2025-05-17,Delivered,108.36,Stock Sufficient,6,2025-05
+ORD0125,2025-06-17,P002,Wireless Mouse,Electronics,Central Distributors,Nagpur,303.11,33,277,100,7,2025-06-24,In Transit,10002.63,Stock Sufficient,7,2025-06
+ORD0126,2025-03-27,P006,Desk,Furniture,Bright Trading,Mumbai,332.72,25,432,91,6,2025-04-02,Delivered,8318.0,Stock Sufficient,6,2025-03
+ORD0127,2025-04-20,P008,Pen Set,Stationery,Everest Supply,Mumbai,321.07,5,432,94,6,2025-04-26,Delivered,1605.35,Stock Sufficient,6,2025-04
+ORD0128,2025-01-16,P007,Notebook Pack,Stationery,Alpha Suppliers,Nagpur,45.65,91,466,46,8,2025-01-24,Delivered,4154.15,Stock Sufficient,8,2025-01
+ORD0129,2025-02-06,P002,Wireless Mouse,Electronics,Delta Wholesale,Mumbai,387.22,24,119,83,16,2025-02-22,In Transit,9293.28,Stock Sufficient,16,2025-02
+ORD0130,2025-01-02,P005,Office Chair,Furniture,Everest Supply,Mumbai,139.27,62,448,99,7,2025-01-09,In Transit,8634.74,Stock Sufficient,7,2025-01
+ORD0131,2025-03-25,P003,Keyboard,Electronics,Everest Supply,Mumbai,408.09,45,455,118,6,2025-03-31,Delivered,18364.05,Stock Sufficient,6,2025-03
+ORD0132,2025-09-26,P008,Pen Set,Stationery,Bright Trading,Mumbai,406.45,80,151,49,4,2025-09-30,Delivered,32516.0,Stock Sufficient,4,2025-09
+ORD0133,2025-04-15,P007,Notebook Pack,Stationery,Alpha Suppliers,Bengaluru,251.35,3,194,31,18,2025-05-03,Delivered,754.05,Stock Sufficient,18,2025-04
+ORD0134,2025-08-28,P007,Notebook Pack,Stationery,Delta Wholesale,Pune,233.46,74,66,110,18,2025-09-15,Delivered,17276.04,Reorder Required,18,2025-08
+ORD0135,2025-02-11,P003,Keyboard,Electronics,Alpha Suppliers,Delhi,145.5,69,398,75,17,2025-02-28,Delayed,10039.5,Stock Sufficient,17,2025-02
+ORD0136,2025-01-02,P003,Keyboard,Electronics,Alpha Suppliers,Mumbai,396.63,99,197,41,20,2025-01-22,In Transit,39266.37,Stock Sufficient,20,2025-01
+ORD0137,2025-10-18,P001,Laptop,Electronics,Central Distributors,Nagpur,206.64,62,362,34,10,2025-10-28,Delivered,12811.68,Stock Sufficient,10,2025-10
+ORD0138,2025-04-08,P002,Wireless Mouse,Electronics,Delta Wholesale,Bengaluru,51.08,83,30,83,8,2025-04-16,Delivered,4239.64,Reorder Required,8,2025-04
+ORD0139,2025-10-16,P009,Water Bottle,Accessories,Bright Trading,Delhi,377.66,61,265,65,18,2025-11-03,Delivered,23037.26,Stock Sufficient,18,2025-10
+ORD0140,2025-08-28,P006,Desk,Furniture,Central Distributors,Pune,639.88,76,79,67,17,2025-09-14,Delivered,48630.88,Stock Sufficient,17,2025-08
+ORD0141,2025-01-05,P010,Backpack,Accessories,Delta Wholesale,Pune,288.86,52,470,38,2,2025-01-07,In Transit,15020.72,Stock Sufficient,2,2025-01
+ORD0142,2025-05-11,P007,Notebook Pack,Stationery,Delta Wholesale,Mumbai,626.55,15,136,46,5,2025-05-16,Delivered,9398.25,Stock Sufficient,5,2025-05
+ORD0143,2025-10-11,P010,Backpack,Accessories,Everest Supply,Pune,326.58,22,440,96,21,2025-11-01,In Transit,7184.76,Stock Sufficient,21,2025-10
+ORD0144,2025-05-06,P007,Notebook Pack,Stationery,Central Distributors,Nagpur,485.99,74,269,100,10,2025-05-16,Delivered,35963.26,Stock Sufficient,10,2025-05
+ORD0145,2025-02-04,P005,Office Chair,Furniture,Everest Supply,Delhi,526.84,86,253,38,17,2025-02-21,Delivered,45308.24,Stock Sufficient,17,2025-02
+ORD0146,2025-09-03,P005,Office Chair,Furniture,Alpha Suppliers,Pune,270.06,97,403,94,11,2025-09-14,In Transit,26195.82,Stock Sufficient,11,2025-09
+ORD0147,2025-05-11,P007,Notebook Pack,Stationery,Bright Trading,Pune,394.4,61,195,66,14,2025-05-25,Delivered,24058.4,Stock Sufficient,14,2025-05
+ORD0148,2025-11-05,P006,Desk,Furniture,Central Distributors,Nagpur,270.1,20,184,65,12,2025-11-17,Delivered,5402.0,Stock Sufficient,12,2025-11
+ORD0149,2025-02-23,P004,Monitor,Electronics,Delta Wholesale,Nagpur,622.49,34,364,51,8,2025-03-03,Delivered,21164.66,Stock Sufficient,8,2025-02
+ORD0150,2025-09-06,P005,Office Chair,Furniture,Everest Supply,Pune,163.27,28,487,46,13,2025-09-19,Delivered,4571.56,Stock Sufficient,13,2025-09
+ORD0151,2025-06-04,P001,Laptop,Electronics,Bright Trading,Nagpur,333.71,5,49,116,11,2025-06-15,Delivered,1668.55,Reorder Required,11,2025-06
+ORD0152,2025-06-13,P007,Notebook Pack,Stationery,Alpha Suppliers,Pune,219.81,25,159,98,19,2025-07-02,In Transit,5495.25,Stock Sufficient,19,2025-06
+ORD0153,2025-10-25,P008,Pen Set,Stationery,Everest Supply,Delhi,621.33,98,296,36,4,2025-10-29,Delivered,60890.34,Stock Sufficient,4,2025-10
+ORD0154,2025-04-11,P010,Backpack,Accessories,Central Distributors,Mumbai,555.94,10,372,85,6,2025-04-17,Delivered,5559.4,Stock Sufficient,6,2025-04
+ORD0155,2025-02-24,P006,Desk,Furniture,Bright Trading,Mumbai,559.68,16,190,82,3,2025-02-27,Delivered,8954.88,Stock Sufficient,3,2025-02
+ORD0156,2025-04-08,P008,Pen Set,Stationery,Bright Trading,Bengaluru,503.61,41,19,99,18,2025-04-26,Delivered,20648.01,Reorder Required,18,2025-04
+ORD0157,2025-11-07,P007,Notebook Pack,Stationery,Alpha Suppliers,Pune,101.24,89,195,53,10,2025-11-17,In Transit,9010.36,Stock Sufficient,10,2025-11
+ORD0158,2025-03-01,P007,Notebook Pack,Stationery,Central Distributors,Nagpur,189.61,45,440,93,15,2025-03-16,In Transit,8532.45,Stock Sufficient,15,2025-03
+ORD0159,2025-10-16,P006,Desk,Furniture,Bright Trading,Mumbai,191.53,53,169,52,16,2025-11-01,Delivered,10151.09,Stock Sufficient,16,2025-10
+ORD0160,2025-11-07,P001,Laptop,Electronics,Everest Supply,Nagpur,355.77,77,144,74,3,2025-11-10,Delivered,27394.29,Stock Sufficient,3,2025-11
+ORD0161,2025-06-27,P004,Monitor,Electronics,Central Distributors,Pune,116.65,14,95,115,18,2025-07-15,Delivered,1633.1,Reorder Required,18,2025-06
+ORD0162,2025-11-11,P009,Water Bottle,Accessories,Alpha Suppliers,Pune,166.71,55,86,52,4,2025-11-15,Delivered,9169.05,Stock Sufficient,4,2025-11
+ORD0163,2025-02-09,P004,Monitor,Electronics,Everest Supply,Nagpur,410.96,32,40,71,5,2025-02-14,Delivered,13150.72,Reorder Required,5,2025-02
+ORD0164,2025-06-25,P006,Desk,Furniture,Alpha Suppliers,Bengaluru,539.17,98,409,96,15,2025-07-10,Delivered,52838.66,Stock Sufficient,15,2025-06
+ORD0165,2025-02-20,P009,Water Bottle,Accessories,Everest Supply,Delhi,70.57,34,466,60,18,2025-03-10,In Transit,2399.38,Stock Sufficient,18,2025-02
+ORD0166,2025-07-25,P007,Notebook Pack,Stationery,Delta Wholesale,Delhi,169.29,79,109,113,3,2025-07-28,Delivered,13373.91,Reorder Required,3,2025-07
+ORD0167,2025-07-30,P003,Keyboard,Electronics,Alpha Suppliers,Mumbai,211.35,99,439,35,17,2025-08-16,Delivered,20923.65,Stock Sufficient,17,2025-07
+ORD0168,2025-02-12,P008,Pen Set,Stationery,Alpha Suppliers,Delhi,279.69,63,80,112,10,2025-02-22,Delivered,17620.47,Reorder Required,10,2025-02
+ORD0169,2025-08-28,P005,Office Chair,Furniture,Central Distributors,Pune,405.81,66,41,72,16,2025-09-13,Delayed,26783.46,Reorder Required,16,2025-08
+ORD0170,2025-04-24,P006,Desk,Furniture,Alpha Suppliers,Nagpur,556.06,68,293,33,13,2025-05-07,Delivered,37812.08,Stock Sufficient,13,2025-04
+ORD0171,2025-10-22,P003,Keyboard,Electronics,Delta Wholesale,Pune,364.16,99,376,89,16,2025-11-07,Delivered,36051.84,Stock Sufficient,16,2025-10
+ORD0172,2025-11-09,P004,Monitor,Electronics,Bright Trading,Delhi,285.92,74,447,80,16,2025-11-25,Delivered,21158.08,Stock Sufficient,16,2025-11
+ORD0173,2025-06-17,P006,Desk,Furniture,Everest Supply,Pune,434.71,42,204,60,16,2025-07-03,Delivered,18257.82,Stock Sufficient,16,2025-06
+ORD0174,2025-05-26,P005,Office Chair,Furniture,Alpha Suppliers,Bengaluru,447.17,10,69,88,7,2025-06-02,Delivered,4471.7,Reorder Required,7,2025-05
+ORD0175,2025-01-07,P004,Monitor,Electronics,Bright Trading,Bengaluru,514.67,20,470,107,19,2025-01-26,Delivered,10293.4,Stock Sufficient,19,2025-01
+ORD0176,2025-08-09,P010,Backpack,Accessories,Alpha Suppliers,Bengaluru,124.58,28,143,55,5,2025-08-14,Delivered,3488.24,Stock Sufficient,5,2025-08
+ORD0177,2025-10-28,P010,Backpack,Accessories,Bright Trading,Bengaluru,467.85,54,385,115,16,2025-11-13,Delivered,25263.9,Stock Sufficient,16,2025-10
+ORD0178,2025-03-26,P008,Pen Set,Stationery,Delta Wholesale,Nagpur,635.44,32,262,65,8,2025-04-03,Delivered,20334.08,Stock Sufficient,8,2025-03
+ORD0179,2025-01-08,P006,Desk,Furniture,Central Distributors,Delhi,412.24,87,184,69,12,2025-01-20,Delayed,35864.88,Stock Sufficient,12,2025-01
+ORD0180,2025-10-09,P009,Water Bottle,Accessories,Bright Trading,Bengaluru,338.79,54,224,86,8,2025-10-17,Delivered,18294.66,Stock Sufficient,8,2025-10
+ORD0181,2025-03-22,P009,Water Bottle,Accessories,Everest Supply,Bengaluru,554.43,92,468,118,10,2025-04-01,Delivered,51007.56,Stock Sufficient,10,2025-03
+ORD0182,2025-09-10,P010,Backpack,Accessories,Delta Wholesale,Nagpur,318.44,48,351,51,6,2025-09-16,Delivered,15285.12,Stock Sufficient,6,2025-09
+ORD0183,2025-04-06,P007,Notebook Pack,Stationery,Bright Trading,Mumbai,290.09,59,146,49,8,2025-04-14,In Transit,17115.31,Stock Sufficient,8,2025-04
+ORD0184,2025-10-11,P003,Keyboard,Electronics,Alpha Suppliers,Pune,245.04,1,229,101,13,2025-10-24,In Transit,245.04,Stock Sufficient,13,2025-10
+ORD0185,2025-02-15,P003,Keyboard,Electronics,Delta Wholesale,Delhi,277.94,12,228,119,15,2025-03-02,Delivered,3335.28,Stock Sufficient,15,2025-02
+ORD0186,2025-02-20,P010,Backpack,Accessories,Central Distributors,Mumbai,609.07,62,148,118,2,2025-02-22,Delivered,37762.34,Stock Sufficient,2,2025-02
+ORD0187,2025-02-15,P010,Backpack,Accessories,Delta Wholesale,Pune,579.76,27,115,89,13,2025-02-28,Delivered,15653.52,Stock Sufficient,13,2025-02
+ORD0188,2025-10-02,P008,Pen Set,Stationery,Alpha Suppliers,Nagpur,376.83,42,125,75,13,2025-10-15,Delivered,15826.86,Stock Sufficient,13,2025-10
+ORD0189,2025-08-04,P008,Pen Set,Stationery,Everest Supply,Nagpur,355.04,99,57,38,2,2025-08-06,Delivered,35148.96,Stock Sufficient,2,2025-08
+ORD0190,2025-11-19,P002,Wireless Mouse,Electronics,Bright Trading,Pune,299.11,46,108,34,8,2025-11-27,Delivered,13759.06,Stock Sufficient,8,2025-11
+ORD0191,2025-04-27,P008,Pen Set,Stationery,Delta Wholesale,Delhi,540.95,83,468,67,8,2025-05-05,Delivered,44898.85,Stock Sufficient,8,2025-04
+ORD0192,2025-09-05,P003,Keyboard,Electronics,Everest Supply,Nagpur,584.75,49,137,42,16,2025-09-21,In Transit,28652.75,Stock Sufficient,16,2025-09
+ORD0193,2025-02-01,P010,Backpack,Accessories,Alpha Suppliers,Pune,81.19,53,257,34,8,2025-02-09,Delivered,4303.07,Stock Sufficient,8,2025-02
+ORD0194,2025-05-24,P001,Laptop,Electronics,Delta Wholesale,Nagpur,437.88,4,374,104,19,2025-06-12,Delivered,1751.52,Stock Sufficient,19,2025-05
+ORD0195,2025-02-18,P001,Laptop,Electronics,Everest Supply,Pune,368.75,82,230,103,3,2025-02-21,Delivered,30237.5,Stock Sufficient,3,2025-02
+ORD0196,2025-05-11,P005,Office Chair,Furniture,Delta Wholesale,Mumbai,498.92,26,104,75,12,2025-05-23,In Transit,12971.92,Stock Sufficient,12,2025-05
+ORD0197,2025-06-03,P008,Pen Set,Stationery,Bright Trading,Mumbai,167.11,22,326,97,8,2025-06-11,Delivered,3676.42,Stock Sufficient,8,2025-06
+ORD0198,2025-01-29,P008,Pen Set,Stationery,Alpha Suppliers,Nagpur,542.1,18,35,65,8,2025-02-06,Delayed,9757.8,Reorder Required,8,2025-01
+ORD0199,2025-02-15,P009,Water Bottle,Accessories,Delta Wholesale,Nagpur,279.68,45,95,108,21,2025-03-08,Delayed,12585.6,Reorder Required,21,2025-02
+ORD0200,2025-10-16,P010,Backpack,Accessories,Alpha Suppliers,Delhi,440.21,22,473,56,11,2025-10-27,Delivered,9684.62,Stock Sufficient,11,2025-10
+ORD0201,2025-07-06,P001,Laptop,Electronics,Central Distributors,Pune,473.42,83,234,32,16,2025-07-22,Delivered,39293.86,Stock Sufficient,16,2025-07
+ORD0202,2025-07-18,P010,Backpack,Accessories,Central Distributors,Delhi,295.38,26,132,98,9,2025-07-27,In Transit,7679.88,Stock Sufficient,9,2025-07
+ORD0203,2025-07-05,P004,Monitor,Electronics,Bright Trading,Delhi,358.37,27,85,58,5,2025-07-10,Delivered,9675.99,Stock Sufficient,5,2025-07
+ORD0204,2025-08-12,P007,Notebook Pack,Stationery,Alpha Suppliers,Pune,169.49,1,301,110,18,2025-08-30,Delivered,169.49,Stock Sufficient,18,2025-08
+ORD0205,2025-02-26,P008,Pen Set,Stationery,Everest Supply,Nagpur,330.42,47,421,114,18,2025-03-16,Delivered,15529.74,Stock Sufficient,18,2025-02
+ORD0206,2025-03-13,P004,Monitor,Electronics,Central Distributors,Mumbai,454.51,20,18,49,11,2025-03-24,Delivered,9090.2,Reorder Required,11,2025-03
+ORD0207,2025-03-10,P005,Office Chair,Furniture,Central Distributors,Mumbai,122.16,18,327,107,4,2025-03-14,Delivered,2198.88,Stock Sufficient,4,2025-03
+ORD0208,2025-04-30,P004,Monitor,Electronics,Alpha Suppliers,Mumbai,201.53,36,465,84,6,2025-05-06,Delivered,7255.08,Stock Sufficient,6,2025-04
+ORD0209,2025-10-21,P009,Water Bottle,Accessories,Everest Supply,Delhi,105.52,10,30,40,2,2025-10-23,Delivered,1055.2,Reorder Required,2,2025-10
+ORD0210,2025-02-10,P005,Office Chair,Furniture,Everest Supply,Bengaluru,540.08,75,347,77,5,2025-02-15,Delayed,40506.0,Stock Sufficient,5,2025-02
+ORD0211,2025-01-15,P005,Office Chair,Furniture,Central Distributors,Nagpur,618.67,33,47,81,6,2025-01-21,In Transit,20416.11,Reorder Required,6,2025-01
+ORD0212,2025-02-26,P010,Backpack,Accessories,Everest Supply,Pune,341.14,50,148,117,18,2025-03-16,Delivered,17057.0,Stock Sufficient,18,2025-02
+ORD0213,2025-05-12,P009,Water Bottle,Accessories,Central Distributors,Mumbai,235.86,13,112,47,17,2025-05-29,Delivered,3066.18,Stock Sufficient,17,2025-05
+ORD0214,2025-10-13,P008,Pen Set,Stationery,Central Distributors,Mumbai,289.29,36,222,68,2,2025-10-15,Delivered,10414.44,Stock Sufficient,2,2025-10
+ORD0215,2025-11-02,P004,Monitor,Electronics,Everest Supply,Delhi,240.85,39,139,70,18,2025-11-20,Delivered,9393.15,Stock Sufficient,18,2025-11
+ORD0216,2025-06-02,P004,Monitor,Electronics,Delta Wholesale,Pune,235.64,55,485,61,7,2025-06-09,Delivered,12960.2,Stock Sufficient,7,2025-06
+ORD0217,2025-02-01,P006,Desk,Furniture,Alpha Suppliers,Mumbai,277.35,72,432,49,8,2025-02-09,Delivered,19969.2,Stock Sufficient,8,2025-02
+ORD0218,2025-09-07,P008,Pen Set,Stationery,Bright Trading,Mumbai,605.78,82,94,83,12,2025-09-19,Delivered,49673.96,Stock Sufficient,12,2025-09
+ORD0219,2025-01-18,P010,Backpack,Accessories,Everest Supply,Bengaluru,603.58,39,461,82,15,2025-02-02,Delivered,23539.62,Stock Sufficient,15,2025-01
+ORD0220,2025-01-13,P007,Notebook Pack,Stationery,Delta Wholesale,Bengaluru,56.18,56,171,96,20,2025-02-02,In Transit,3146.08,Stock Sufficient,20,2025-01
+ORD0221,2025-06-13,P003,Keyboard,Electronics,Central Distributors,Mumbai,519.86,1,468,59,6,2025-06-19,In Transit,519.86,Stock Sufficient,6,2025-06
+ORD0222,2025-05-04,P010,Backpack,Accessories,Central Distributors,Nagpur,137.96,27,220,99,19,2025-05-23,Delivered,3724.92,Stock Sufficient,19,2025-05
+ORD0223,2025-06-27,P003,Keyboard,Electronics,Everest Supply,Nagpur,561.94,96,426,46,6,2025-07-03,Delivered,53946.24,Stock Sufficient,6,2025-06
+ORD0224,2025-10-17,P010,Backpack,Accessories,Bright Trading,Nagpur,534.69,11,255,73,13,2025-10-30,Delivered,5881.59,Stock Sufficient,13,2025-10
+ORD0225,2025-11-21,P007,Notebook Pack,Stationery,Delta Wholesale,Bengaluru,265.69,43,68,67,16,2025-12-07,Delivered,11424.67,Stock Sufficient,16,2025-11
+ORD0226,2025-09-20,P009,Water Bottle,Accessories,Everest Supply,Nagpur,225.32,29,366,108,6,2025-09-26,Delivered,6534.28,Stock Sufficient,6,2025-09
+ORD0227,2025-06-21,P010,Backpack,Accessories,Central Distributors,Mumbai,139.67,69,315,90,12,2025-07-03,Delivered,9637.23,Stock Sufficient,12,2025-06
+ORD0228,2025-07-24,P008,Pen Set,Stationery,Alpha Suppliers,Mumbai,358.57,46,466,49,4,2025-07-28,Delivered,16494.22,Stock Sufficient,4,2025-07
+ORD0229,2025-03-04,P006,Desk,Furniture,Bright Trading,Nagpur,617.87,10,103,66,11,2025-03-15,In Transit,6178.7,Stock Sufficient,11,2025-03
+ORD0230,2025-11-18,P005,Office Chair,Furniture,Alpha Suppliers,Mumbai,571.56,65,442,87,6,2025-11-24,Delivered,37151.4,Stock Sufficient,6,2025-11
+ORD0231,2025-05-23,P002,Wireless Mouse,Electronics,Alpha Suppliers,Pune,646.06,53,241,116,9,2025-06-01,Delivered,34241.18,Stock Sufficient,9,2025-05
+ORD0232,2025-08-21,P003,Keyboard,Electronics,Bright Trading,Mumbai,67.52,90,158,114,12,2025-09-02,In Transit,6076.8,Stock Sufficient,12,2025-08
+ORD0233,2025-02-08,P010,Backpack,Accessories,Alpha Suppliers,Nagpur,135.01,83,362,78,7,2025-02-15,In Transit,11205.83,Stock Sufficient,7,2025-02
+ORD0234,2025-07-07,P009,Water Bottle,Accessories,Bright Trading,Delhi,78.5,45,90,117,16,2025-07-23,Delivered,3532.5,Reorder Required,16,2025-07
+ORD0235,2025-03-04,P008,Pen Set,Stationery,Bright Trading,Nagpur,97.51,96,338,108,12,2025-03-16,Delivered,9360.96,Stock Sufficient,12,2025-03
+ORD0236,2025-10-01,P006,Desk,Furniture,Everest Supply,Delhi,615.46,84,315,41,4,2025-10-05,In Transit,51698.64,Stock Sufficient,4,2025-10
+ORD0237,2025-06-30,P004,Monitor,Electronics,Central Distributors,Bengaluru,632.8,89,221,93,9,2025-07-09,Delivered,56319.2,Stock Sufficient,9,2025-06
+ORD0238,2025-05-31,P005,Office Chair,Furniture,Bright Trading,Pune,278.82,36,61,38,19,2025-06-19,Delivered,10037.52,Stock Sufficient,19,2025-05
+ORD0239,2025-09-15,P006,Desk,Furniture,Central Distributors,Nagpur,413.45,93,47,33,16,2025-10-01,Delivered,38450.85,Stock Sufficient,16,2025-09
+ORD0240,2025-03-09,P009,Water Bottle,Accessories,Everest Supply,Bengaluru,354.61,22,333,114,7,2025-03-16,Delayed,7801.42,Stock Sufficient,7,2025-03
+ORD0241,2025-03-19,P001,Laptop,Electronics,Alpha Suppliers,Pune,78.63,16,78,47,13,2025-04-01,Delivered,1258.08,Stock Sufficient,13,2025-03
+ORD0242,2025-10-29,P004,Monitor,Electronics,Central Distributors,Delhi,163.14,62,256,102,7,2025-11-05,Delivered,10114.68,Stock Sufficient,7,2025-10
+ORD0243,2025-10-13,P007,Notebook Pack,Stationery,Everest Supply,Nagpur,95.25,35,238,50,14,2025-10-27,Delivered,3333.75,Stock Sufficient,14,2025-10
+ORD0244,2025-11-09,P007,Notebook Pack,Stationery,Bright Trading,Pune,369.69,77,214,46,18,2025-11-27,Delivered,28466.13,Stock Sufficient,18,2025-11
+ORD0245,2025-08-04,P002,Wireless Mouse,Electronics,Delta Wholesale,Nagpur,179.47,44,384,94,5,2025-08-09,Delivered,7896.68,Stock Sufficient,5,2025-08
+ORD0246,2025-11-06,P008,Pen Set,Stationery,Alpha Suppliers,Bengaluru,343.57,11,267,76,17,2025-11-23,Delivered,3779.27,Stock Sufficient,17,2025-11
+ORD0247,2025-05-25,P010,Backpack,Accessories,Everest Supply,Nagpur,331.55,49,461,67,7,2025-06-01,Delivered,16245.95,Stock Sufficient,7,2025-05
+ORD0248,2025-07-15,P008,Pen Set,Stationery,Bright Trading,Delhi,71.01,64,300,118,6,2025-07-21,Delivered,4544.64,Stock Sufficient,6,2025-07
+ORD0249,2025-10-23,P005,Office Chair,Furniture,Central Distributors,Delhi,541.55,6,361,88,7,2025-10-30,In Transit,3249.3,Stock Sufficient,7,2025-10
+ORD0250,2025-05-22,P010,Backpack,Accessories,Delta Wholesale,Nagpur,424.95,85,154,61,11,2025-06-02,Delivered,36120.75,Stock Sufficient,11,2025-05
+ORD0251,2025-08-10,P008,Pen Set,Stationery,Everest Supply,Delhi,299.3,37,316,103,20,2025-08-30,Delivered,11074.1,Stock Sufficient,20,2025-08
+ORD0252,2025-09-01,P001,Laptop,Electronics,Central Distributors,Mumbai,494.57,22,178,41,11,2025-09-12,Delivered,10880.54,Stock Sufficient,11,2025-09
+ORD0253,2025-07-26,P004,Monitor,Electronics,Delta Wholesale,Pune,206.28,89,283,39,4,2025-07-30,Delayed,18358.92,Stock Sufficient,4,2025-07
+ORD0254,2025-02-20,P009,Water Bottle,Accessories,Alpha Suppliers,Pune,362.93,29,98,109,7,2025-02-27,In Transit,10524.97,Reorder Required,7,2025-02
+ORD0255,2025-08-22,P002,Wireless Mouse,Electronics,Alpha Suppliers,Delhi,331.83,36,402,43,18,2025-09-09,Delivered,11945.88,Stock Sufficient,18,2025-08
+ORD0256,2025-04-12,P003,Keyboard,Electronics,Alpha Suppliers,Delhi,470.07,55,78,36,9,2025-04-21,Delivered,25853.85,Stock Sufficient,9,2025-04
+ORD0257,2025-09-16,P003,Keyboard,Electronics,Delta Wholesale,Nagpur,313.43,81,222,103,13,2025-09-29,Delivered,25387.83,Stock Sufficient,13,2025-09
+ORD0258,2025-04-30,P004,Monitor,Electronics,Alpha Suppliers,Pune,279.16,47,360,51,5,2025-05-05,In Transit,13120.52,Stock Sufficient,5,2025-04
+ORD0259,2025-04-14,P002,Wireless Mouse,Electronics,Bright Trading,Pune,307.68,13,351,57,5,2025-04-19,Delivered,3999.84,Stock Sufficient,5,2025-04
+ORD0260,2025-03-19,P010,Backpack,Accessories,Delta Wholesale,Nagpur,343.74,93,316,87,12,2025-03-31,In Transit,31967.82,Stock Sufficient,12,2025-03
+ORD0261,2025-11-26,P007,Notebook Pack,Stationery,Delta Wholesale,Mumbai,594.25,89,254,101,11,2025-12-07,Delivered,52888.25,Stock Sufficient,11,2025-11
+ORD0262,2025-01-27,P008,Pen Set,Stationery,Alpha Suppliers,Mumbai,341.53,48,248,66,16,2025-02-12,Delivered,16393.44,Stock Sufficient,16,2025-01
+ORD0263,2025-07-02,P008,Pen Set,Stationery,Everest Supply,Bengaluru,177.36,11,102,101,14,2025-07-16,In Transit,1950.96,Stock Sufficient,14,2025-07
+ORD0264,2025-11-25,P008,Pen Set,Stationery,Everest Supply,Nagpur,231.75,89,68,66,15,2025-12-10,Delivered,20625.75,Stock Sufficient,15,2025-11
+ORD0265,2025-07-20,P009,Water Bottle,Accessories,Everest Supply,Mumbai,379.77,35,309,56,14,2025-08-03,Delivered,13291.95,Stock Sufficient,14,2025-07
+ORD0266,2025-03-06,P003,Keyboard,Electronics,Alpha Suppliers,Delhi,285.76,94,34,105,16,2025-03-22,Delivered,26861.44,Reorder Required,16,2025-03
+ORD0267,2025-03-05,P007,Notebook Pack,Stationery,Alpha Suppliers,Pune,201.47,81,461,112,16,2025-03-21,Delivered,16319.07,Stock Sufficient,16,2025-03
+ORD0268,2025-08-12,P003,Keyboard,Electronics,Everest Supply,Mumbai,208.49,24,174,116,21,2025-09-02,Delivered,5003.76,Stock Sufficient,21,2025-08
+ORD0269,2025-05-22,P001,Laptop,Electronics,Central Distributors,Delhi,513.23,26,306,99,21,2025-06-12,Delivered,13343.98,Stock Sufficient,21,2025-05
+ORD0270,2025-10-03,P008,Pen Set,Stationery,Bright Trading,Delhi,388.41,1,184,119,18,2025-10-21,Delivered,388.41,Stock Sufficient,18,2025-10
+ORD0271,2025-03-10,P003,Keyboard,Electronics,Central Distributors,Delhi,94.32,81,74,65,19,2025-03-29,Delivered,7639.92,Stock Sufficient,19,2025-03
+ORD0272,2025-05-03,P002,Wireless Mouse,Electronics,Alpha Suppliers,Nagpur,290.13,20,220,73,6,2025-05-09,In Transit,5802.6,Stock Sufficient,6,2025-05
+ORD0273,2025-07-31,P006,Desk,Furniture,Delta Wholesale,Nagpur,291.22,98,328,66,16,2025-08-16,Delayed,28539.56,Stock Sufficient,16,2025-07
+ORD0274,2025-03-23,P001,Laptop,Electronics,Delta Wholesale,Nagpur,99.65,75,209,72,21,2025-04-13,Delivered,7473.75,Stock Sufficient,21,2025-03
+ORD0275,2025-03-03,P002,Wireless Mouse,Electronics,Central Distributors,Pune,525.6,29,109,111,10,2025-03-13,In Transit,15242.4,Reorder Required,10,2025-03
+ORD0276,2025-03-29,P007,Notebook Pack,Stationery,Bright Trading,Nagpur,122.37,26,16,114,14,2025-04-12,Delivered,3181.62,Reorder Required,14,2025-03
+ORD0277,2025-03-16,P010,Backpack,Accessories,Everest Supply,Delhi,61.42,40,47,44,10,2025-03-26,Delivered,2456.8,Stock Sufficient,10,2025-03
+ORD0278,2025-09-16,P005,Office Chair,Furniture,Bright Trading,Pune,559.11,91,127,106,5,2025-09-21,Delivered,50879.01,Stock Sufficient,5,2025-09
+ORD0279,2025-01-17,P006,Desk,Furniture,Everest Supply,Mumbai,417.54,31,271,98,19,2025-02-05,Delivered,12943.74,Stock Sufficient,19,2025-01
+ORD0280,2025-09-15,P002,Wireless Mouse,Electronics,Everest Supply,Nagpur,309.15,73,33,108,5,2025-09-20,Delivered,22567.95,Reorder Required,5,2025-09
+ORD0281,2025-09-03,P010,Backpack,Accessories,Everest Supply,Nagpur,215.59,75,214,40,2,2025-09-05,Delivered,16169.25,Stock Sufficient,2,2025-09
+ORD0282,2025-06-15,P004,Monitor,Electronics,Central Distributors,Mumbai,281.01,58,416,100,15,2025-06-30,In Transit,16298.58,Stock Sufficient,15,2025-06
+ORD0283,2025-03-23,P008,Pen Set,Stationery,Delta Wholesale,Pune,359.09,68,399,46,17,2025-04-09,In Transit,24418.12,Stock Sufficient,17,2025-03
+ORD0284,2025-11-14,P005,Office Chair,Furniture,Delta Wholesale,Bengaluru,640.35,91,199,61,2,2025-11-16,Delivered,58271.85,Stock Sufficient,2,2025-11
+ORD0285,2025-06-06,P007,Notebook Pack,Stationery,Everest Supply,Pune,291.55,10,309,108,3,2025-06-09,Delivered,2915.5,Stock Sufficient,3,2025-06
+ORD0286,2025-09-17,P006,Desk,Furniture,Bright Trading,Delhi,578.95,98,391,57,14,2025-10-01,In Transit,56737.1,Stock Sufficient,14,2025-09
+ORD0287,2025-04-22,P003,Keyboard,Electronics,Delta Wholesale,Pune,546.05,66,474,32,6,2025-04-28,Delivered,36039.3,Stock Sufficient,6,2025-04
+ORD0288,2025-08-23,P010,Backpack,Accessories,Central Distributors,Delhi,73.68,50,228,61,8,2025-08-31,In Transit,3684.0,Stock Sufficient,8,2025-08
+ORD0289,2025-01-11,P008,Pen Set,Stationery,Bright Trading,Mumbai,71.04,94,183,97,18,2025-01-29,Delivered,6677.76,Stock Sufficient,18,2025-01
+ORD0290,2025-10-13,P006,Desk,Furniture,Delta Wholesale,Delhi,171.71,88,276,77,6,2025-10-19,In Transit,15110.48,Stock Sufficient,6,2025-10
+ORD0291,2025-03-23,P008,Pen Set,Stationery,Bright Trading,Mumbai,624.69,3,224,93,17,2025-04-09,Delivered,1874.07,Stock Sufficient,17,2025-03
+ORD0292,2025-09-03,P004,Monitor,Electronics,Central Distributors,Nagpur,314.21,48,35,87,20,2025-09-23,Delivered,15082.08,Reorder Required,20,2025-09
+ORD0293,2025-10-21,P001,Laptop,Electronics,Everest Supply,Nagpur,392.95,35,68,42,18,2025-11-08,Delayed,13753.25,Stock Sufficient,18,2025-10
+ORD0294,2025-10-25,P002,Wireless Mouse,Electronics,Everest Supply,Bengaluru,143.17,33,149,49,15,2025-11-09,Delivered,4724.61,Stock Sufficient,15,2025-10
+ORD0295,2025-02-09,P002,Wireless Mouse,Electronics,Alpha Suppliers,Nagpur,85.18,98,19,41,9,2025-02-18,In Transit,8347.64,Reorder Required,9,2025-02
+ORD0296,2025-07-11,P008,Pen Set,Stationery,Delta Wholesale,Nagpur,578.13,63,157,87,3,2025-07-14,Delivered,36422.19,Stock Sufficient,3,2025-07
+ORD0297,2025-08-24,P010,Backpack,Accessories,Central Distributors,Delhi,325.27,35,38,45,10,2025-09-03,In Transit,11384.45,Reorder Required,10,2025-08
+ORD0298,2025-03-28,P008,Pen Set,Stationery,Alpha Suppliers,Delhi,553.66,25,346,59,10,2025-04-07,Delivered,13841.5,Stock Sufficient,10,2025-03
+ORD0299,2025-10-10,P007,Notebook Pack,Stationery,Alpha Suppliers,Bengaluru,227.68,76,377,49,19,2025-10-29,Delivered,17303.68,Stock Sufficient,19,2025-10
+ORD0300,2025-10-28,P007,Notebook Pack,Stationery,Bright Trading,Bengaluru,216.8,57,172,79,4,2025-11-01,Delivered,12357.6,Stock Sufficient,4,2025-10
+ORD0301,2025-07-21,P005,Office Chair,Furniture,Delta Wholesale,Bengaluru,463.06,14,310,90,5,2025-07-26,Delivered,6482.84,Stock Sufficient,5,2025-07
+ORD0302,2025-01-25,P007,Notebook Pack,Stationery,Central Distributors,Nagpur,92.89,41,498,50,17,2025-02-11,Delivered,3808.49,Stock Sufficient,17,2025-01
+ORD0303,2025-09-03,P009,Water Bottle,Accessories,Bright Trading,Bengaluru,372.94,83,23,98,17,2025-09-20,Delivered,30954.02,Reorder Required,17,2025-09
+ORD0304,2025-06-14,P006,Desk,Furniture,Delta Wholesale,Delhi,340.01,92,479,77,3,2025-06-17,Delivered,31280.92,Stock Sufficient,3,2025-06
+ORD0305,2025-09-01,P010,Backpack,Accessories,Alpha Suppliers,Mumbai,333.77,52,259,112,4,2025-09-05,Delivered,17356.04,Stock Sufficient,4,2025-09
+ORD0306,2025-06-04,P006,Desk,Furniture,Everest Supply,Mumbai,150.34,45,215,49,21,2025-06-25,Delivered,6765.3,Stock Sufficient,21,2025-06
+ORD0307,2025-01-01,P006,Desk,Furniture,Central Distributors,Pune,487.41,77,356,32,14,2025-01-15,Delivered,37530.57,Stock Sufficient,14,2025-01
+ORD0308,2025-02-20,P010,Backpack,Accessories,Everest Supply,Bengaluru,422.25,17,101,59,4,2025-02-24,Delivered,7178.25,Stock Sufficient,4,2025-02
+ORD0309,2025-05-17,P004,Monitor,Electronics,Delta Wholesale,Nagpur,592.53,23,472,75,7,2025-05-24,In Transit,13628.19,Stock Sufficient,7,2025-05
+ORD0310,2025-10-08,P005,Office Chair,Furniture,Everest Supply,Bengaluru,215.0,23,178,52,9,2025-10-17,Delivered,4945.0,Stock Sufficient,9,2025-10
+ORD0311,2025-07-12,P007,Notebook Pack,Stationery,Everest Supply,Nagpur,361.33,99,173,87,17,2025-07-29,In Transit,35771.67,Stock Sufficient,17,2025-07
+ORD0312,2025-11-04,P005,Office Chair,Furniture,Bright Trading,Pune,548.03,53,116,57,8,2025-11-12,Delivered,29045.59,Stock Sufficient,8,2025-11
+ORD0313,2025-11-22,P003,Keyboard,Electronics,Everest Supply,Bengaluru,527.05,90,480,54,10,2025-12-02,Delivered,47434.5,Stock Sufficient,10,2025-11
+ORD0314,2025-06-30,P007,Notebook Pack,Stationery,Central Distributors,Nagpur,428.37,51,209,66,3,2025-07-03,Delivered,21846.87,Stock Sufficient,3,2025-06
+ORD0315,2025-04-21,P009,Water Bottle,Accessories,Bright Trading,Mumbai,155.11,13,268,106,10,2025-05-01,Delivered,2016.43,Stock Sufficient,10,2025-04
+ORD0316,2025-03-17,P001,Laptop,Electronics,Delta Wholesale,Bengaluru,52.91,55,488,58,4,2025-03-21,Delivered,2910.05,Stock Sufficient,4,2025-03
+ORD0317,2025-08-05,P003,Keyboard,Electronics,Bright Trading,Delhi,73.51,7,461,82,19,2025-08-24,Delivered,514.57,Stock Sufficient,19,2025-08
+ORD0318,2025-10-08,P001,Laptop,Electronics,Alpha Suppliers,Mumbai,311.26,61,339,69,4,2025-10-12,Delivered,18986.86,Stock Sufficient,4,2025-10
+ORD0319,2025-09-22,P005,Office Chair,Furniture,Everest Supply,Nagpur,148.95,2,299,111,14,2025-10-06,Delivered,297.9,Stock Sufficient,14,2025-09
+ORD0320,2025-02-19,P007,Notebook Pack,Stationery,Bright Trading,Bengaluru,482.14,66,102,83,19,2025-03-10,Delayed,31821.24,Stock Sufficient,19,2025-02
+ORD0321,2025-06-13,P009,Water Bottle,Accessories,Bright Trading,Bengaluru,259.4,48,371,50,13,2025-06-26,Delivered,12451.2,Stock Sufficient,13,2025-06
+ORD0322,2025-04-27,P002,Wireless Mouse,Electronics,Delta Wholesale,Pune,307.9,2,274,87,11,2025-05-08,Delivered,615.8,Stock Sufficient,11,2025-04
+ORD0323,2025-09-14,P007,Notebook Pack,Stationery,Everest Supply,Pune,102.71,71,433,72,12,2025-09-26,Delivered,7292.41,Stock Sufficient,12,2025-09
+ORD0324,2025-03-23,P007,Notebook Pack,Stationery,Alpha Suppliers,Bengaluru,317.49,23,85,67,5,2025-03-28,Delivered,7302.27,Stock Sufficient,5,2025-03
+ORD0325,2025-09-30,P002,Wireless Mouse,Electronics,Everest Supply,Mumbai,607.04,20,268,31,13,2025-10-13,Delayed,12140.8,Stock Sufficient,13,2025-09
+ORD0326,2025-11-11,P006,Desk,Furniture,Alpha Suppliers,Bengaluru,631.82,76,102,111,12,2025-11-23,Delayed,48018.32,Reorder Required,12,2025-11
+ORD0327,2025-07-01,P002,Wireless Mouse,Electronics,Alpha Suppliers,Nagpur,414.44,85,469,85,17,2025-07-18,Delivered,35227.4,Stock Sufficient,17,2025-07
+ORD0328,2025-07-08,P007,Notebook Pack,Stationery,Alpha Suppliers,Delhi,85.76,74,352,95,12,2025-07-20,In Transit,6346.24,Stock Sufficient,12,2025-07
+ORD0329,2025-06-05,P006,Desk,Furniture,Central Distributors,Mumbai,631.37,31,69,95,16,2025-06-21,Delivered,19572.47,Reorder Required,16,2025-06
+ORD0330,2025-02-27,P010,Backpack,Accessories,Bright Trading,Delhi,614.97,46,262,96,9,2025-03-08,Delivered,28288.62,Stock Sufficient,9,2025-02
+ORD0331,2025-10-11,P010,Backpack,Accessories,Bright Trading,Nagpur,187.44,85,296,85,15,2025-10-26,Delayed,15932.4,Stock Sufficient,15,2025-10
+ORD0332,2025-03-27,P002,Wireless Mouse,Electronics,Delta Wholesale,Delhi,131.86,98,228,37,3,2025-03-30,Delivered,12922.28,Stock Sufficient,3,2025-03
+ORD0333,2025-04-23,P009,Water Bottle,Accessories,Alpha Suppliers,Mumbai,499.8,48,74,55,8,2025-05-01,Delivered,23990.4,Stock Sufficient,8,2025-04
+ORD0334,2025-10-07,P001,Laptop,Electronics,Central Distributors,Pune,312.3,84,401,115,16,2025-10-23,Delivered,26233.2,Stock Sufficient,16,2025-10
+ORD0335,2025-02-08,P002,Wireless Mouse,Electronics,Everest Supply,Delhi,126.4,49,139,43,9,2025-02-17,Delivered,6193.6,Stock Sufficient,9,2025-02
+ORD0336,2025-01-16,P002,Wireless Mouse,Electronics,Bright Trading,Mumbai,309.06,14,346,67,12,2025-01-28,Delivered,4326.84,Stock Sufficient,12,2025-01
+ORD0337,2025-04-03,P003,Keyboard,Electronics,Alpha Suppliers,Delhi,267.97,61,167,88,10,2025-04-13,Delivered,16346.17,Stock Sufficient,10,2025-04
+ORD0338,2025-01-05,P005,Office Chair,Furniture,Bright Trading,Pune,280.38,46,383,102,11,2025-01-16,Delivered,12897.48,Stock Sufficient,11,2025-01
+ORD0339,2025-06-25,P009,Water Bottle,Accessories,Central Distributors,Nagpur,354.23,3,379,61,6,2025-07-01,Delivered,1062.69,Stock Sufficient,6,2025-06
+ORD0340,2025-02-03,P008,Pen Set,Stationery,Delta Wholesale,Bengaluru,53.58,94,490,84,3,2025-02-06,In Transit,5036.52,Stock Sufficient,3,2025-02
+ORD0341,2025-04-04,P010,Backpack,Accessories,Delta Wholesale,Mumbai,606.79,63,491,118,17,2025-04-21,Delivered,38227.77,Stock Sufficient,17,2025-04
+ORD0342,2025-05-27,P004,Monitor,Electronics,Central Distributors,Mumbai,245.13,15,50,118,21,2025-06-17,Delivered,3676.95,Reorder Required,21,2025-05
+ORD0343,2025-05-30,P001,Laptop,Electronics,Everest Supply,Mumbai,332.68,33,79,118,4,2025-06-03,Delivered,10978.44,Reorder Required,4,2025-05
+ORD0344,2025-02-13,P001,Laptop,Electronics,Alpha Suppliers,Delhi,202.14,94,395,75,6,2025-02-19,Delivered,19001.16,Stock Sufficient,6,2025-02
+ORD0345,2025-05-20,P006,Desk,Furniture,Everest Supply,Delhi,632.39,50,487,53,2,2025-05-22,Delivered,31619.5,Stock Sufficient,2,2025-05
+ORD0346,2025-10-11,P008,Pen Set,Stationery,Central Distributors,Nagpur,561.84,28,432,65,5,2025-10-16,Delivered,15731.52,Stock Sufficient,5,2025-10
+ORD0347,2025-11-19,P010,Backpack,Accessories,Alpha Suppliers,Delhi,58.95,30,204,65,6,2025-11-25,Delivered,1768.5,Stock Sufficient,6,2025-11
+ORD0348,2025-08-13,P008,Pen Set,Stationery,Alpha Suppliers,Mumbai,200.72,67,255,61,11,2025-08-24,Delivered,13448.24,Stock Sufficient,11,2025-08
+ORD0349,2025-08-25,P004,Monitor,Electronics,Central Distributors,Delhi,560.1,36,32,81,11,2025-09-05,Delivered,20163.6,Reorder Required,11,2025-08
+ORD0350,2025-10-25,P001,Laptop,Electronics,Bright Trading,Delhi,341.71,4,278,41,10,2025-11-04,Delivered,1366.84,Stock Sufficient,10,2025-10
+ORD0351,2025-09-04,P007,Notebook Pack,Stationery,Alpha Suppliers,Pune,611.51,80,117,84,8,2025-09-12,Delivered,48920.8,Stock Sufficient,8,2025-09
+ORD0352,2025-08-24,P005,Office Chair,Furniture,Everest Supply,Mumbai,139.34,34,60,76,15,2025-09-08,Delivered,4737.56,Reorder Required,15,2025-08
+ORD0353,2025-02-28,P008,Pen Set,Stationery,Delta Wholesale,Pune,605.88,2,304,53,10,2025-03-10,Delivered,1211.76,Stock Sufficient,10,2025-02
+ORD0354,2025-02-05,P010,Backpack,Accessories,Bright Trading,Pune,60.01,28,179,55,17,2025-02-22,Delivered,1680.28,Stock Sufficient,17,2025-02
+ORD0355,2025-05-05,P010,Backpack,Accessories,Bright Trading,Bengaluru,240.03,34,166,38,10,2025-05-15,Delivered,8161.02,Stock Sufficient,10,2025-05
+ORD0356,2025-03-08,P003,Keyboard,Electronics,Delta Wholesale,Mumbai,606.4,99,27,75,7,2025-03-15,Delivered,60033.6,Reorder Required,7,2025-03
+ORD0357,2025-04-14,P010,Backpack,Accessories,Delta Wholesale,Nagpur,555.01,76,242,110,2,2025-04-16,Delivered,42180.76,Stock Sufficient,2,2025-04
+ORD0358,2025-09-11,P002,Wireless Mouse,Electronics,Everest Supply,Delhi,606.84,31,248,38,16,2025-09-27,Delayed,18812.04,Stock Sufficient,16,2025-09
+ORD0359,2025-09-12,P005,Office Chair,Furniture,Alpha Suppliers,Pune,60.85,65,336,99,2,2025-09-14,In Transit,3955.25,Stock Sufficient,2,2025-09
+ORD0360,2025-07-18,P009,Water Bottle,Accessories,Everest Supply,Pune,208.31,10,489,67,12,2025-07-30,Delivered,2083.1,Stock Sufficient,12,2025-07
+ORD0361,2025-05-28,P007,Notebook Pack,Stationery,Bright Trading,Bengaluru,299.31,39,28,109,11,2025-06-08,Delivered,11673.09,Reorder Required,11,2025-05
+ORD0362,2025-10-22,P009,Water Bottle,Accessories,Central Distributors,Delhi,346.53,33,30,67,20,2025-11-11,Delivered,11435.49,Reorder Required,20,2025-10
+ORD0363,2025-06-15,P004,Monitor,Electronics,Alpha Suppliers,Delhi,385.13,35,277,67,2,2025-06-17,In Transit,13479.55,Stock Sufficient,2,2025-06
+ORD0364,2025-03-26,P010,Backpack,Accessories,Everest Supply,Nagpur,630.23,78,291,105,15,2025-04-10,Delivered,49157.94,Stock Sufficient,15,2025-03
+ORD0365,2025-06-23,P010,Backpack,Accessories,Alpha Suppliers,Pune,396.34,82,161,53,13,2025-07-06,Delayed,32499.88,Stock Sufficient,13,2025-06
+ORD0366,2025-02-08,P010,Backpack,Accessories,Central Distributors,Pune,75.9,72,171,83,9,2025-02-17,In Transit,5464.8,Stock Sufficient,9,2025-02
+ORD0367,2025-01-23,P001,Laptop,Electronics,Central Distributors,Pune,444.38,26,192,40,12,2025-02-04,Delayed,11553.88,Stock Sufficient,12,2025-01
+ORD0368,2025-10-23,P003,Keyboard,Electronics,Alpha Suppliers,Pune,398.46,33,170,94,7,2025-10-30,Delivered,13149.18,Stock Sufficient,7,2025-10
+ORD0369,2025-02-21,P005,Office Chair,Furniture,Alpha Suppliers,Delhi,317.76,99,160,108,16,2025-03-09,Delivered,31458.24,Stock Sufficient,16,2025-02
+ORD0370,2025-11-01,P008,Pen Set,Stationery,Alpha Suppliers,Bengaluru,607.08,12,329,115,20,2025-11-21,Delivered,7284.96,Stock Sufficient,20,2025-11
+ORD0371,2025-04-28,P004,Monitor,Electronics,Central Distributors,Delhi,155.93,42,277,110,15,2025-05-13,Delivered,6549.06,Stock Sufficient,15,2025-04
+ORD0372,2025-08-21,P005,Office Chair,Furniture,Alpha Suppliers,Mumbai,438.78,4,55,60,14,2025-09-04,Delivered,1755.12,Reorder Required,14,2025-08
+ORD0373,2025-02-01,P005,Office Chair,Furniture,Everest Supply,Bengaluru,574.52,75,246,42,17,2025-02-18,Delivered,43089.0,Stock Sufficient,17,2025-02
+ORD0374,2025-05-02,P010,Backpack,Accessories,Central Distributors,Mumbai,76.98,30,237,63,19,2025-05-21,Delivered,2309.4,Stock Sufficient,19,2025-05
+ORD0375,2025-05-08,P007,Notebook Pack,Stationery,Alpha Suppliers,Delhi,422.44,26,168,64,5,2025-05-13,Delivered,10983.44,Stock Sufficient,5,2025-05
+ORD0376,2025-06-26,P007,Notebook Pack,Stationery,Delta Wholesale,Nagpur,398.39,38,136,116,21,2025-07-17,Delivered,15138.82,Stock Sufficient,21,2025-06
+ORD0377,2025-10-28,P002,Wireless Mouse,Electronics,Delta Wholesale,Pune,301.75,6,495,92,20,2025-11-17,Delayed,1810.5,Stock Sufficient,20,2025-10
+ORD0378,2025-06-01,P009,Water Bottle,Accessories,Alpha Suppliers,Mumbai,117.2,56,353,97,2,2025-06-03,Delivered,6563.2,Stock Sufficient,2,2025-06
+ORD0379,2025-08-27,P001,Laptop,Electronics,Everest Supply,Mumbai,413.59,63,225,97,18,2025-09-14,In Transit,26056.17,Stock Sufficient,18,2025-08
+ORD0380,2025-10-14,P006,Desk,Furniture,Alpha Suppliers,Nagpur,171.92,56,82,107,2,2025-10-16,Delivered,9627.52,Reorder Required,2,2025-10
+ORD0381,2025-05-19,P005,Office Chair,Furniture,Alpha Suppliers,Bengaluru,469.3,34,158,48,2,2025-05-21,Delivered,15956.2,Stock Sufficient,2,2025-05
+ORD0382,2025-10-21,P005,Office Chair,Furniture,Delta Wholesale,Nagpur,218.31,20,101,117,16,2025-11-06,Delivered,4366.2,Reorder Required,16,2025-10
+ORD0383,2025-07-21,P006,Desk,Furniture,Bright Trading,Delhi,64.11,30,41,95,6,2025-07-27,Delivered,1923.3,Reorder Required,6,2025-07
+ORD0384,2025-01-02,P009,Water Bottle,Accessories,Delta Wholesale,Bengaluru,501.47,94,109,72,21,2025-01-23,Delivered,47138.18,Stock Sufficient,21,2025-01
+ORD0385,2025-05-24,P009,Water Bottle,Accessories,Bright Trading,Delhi,303.0,52,149,83,3,2025-05-27,In Transit,15756.0,Stock Sufficient,3,2025-05
+ORD0386,2025-11-25,P007,Notebook Pack,Stationery,Alpha Suppliers,Pune,150.23,39,382,61,18,2025-12-13,Delivered,5858.97,Stock Sufficient,18,2025-11
+ORD0387,2025-02-27,P003,Keyboard,Electronics,Delta Wholesale,Bengaluru,600.74,50,422,32,4,2025-03-03,Delivered,30037.0,Stock Sufficient,4,2025-02
+ORD0388,2025-05-14,P001,Laptop,Electronics,Alpha Suppliers,Pune,641.48,27,169,48,16,2025-05-30,Delivered,17319.96,Stock Sufficient,16,2025-05
+ORD0389,2025-07-09,P002,Wireless Mouse,Electronics,Central Distributors,Bengaluru,269.81,58,159,104,10,2025-07-19,Delivered,15648.98,Stock Sufficient,10,2025-07
+ORD0390,2025-05-22,P008,Pen Set,Stationery,Delta Wholesale,Pune,265.44,86,280,81,3,2025-05-25,Delivered,22827.84,Stock Sufficient,3,2025-05
+ORD0391,2025-02-26,P004,Monitor,Electronics,Alpha Suppliers,Mumbai,215.72,73,8,95,15,2025-03-13,Delivered,15747.56,Reorder Required,15,2025-02
+ORD0392,2025-10-12,P010,Backpack,Accessories,Everest Supply,Nagpur,54.49,9,444,35,16,2025-10-28,In Transit,490.41,Stock Sufficient,16,2025-10
+ORD0393,2025-03-19,P008,Pen Set,Stationery,Central Distributors,Delhi,525.27,43,443,74,11,2025-03-30,Delivered,22586.61,Stock Sufficient,11,2025-03
+ORD0394,2025-11-23,P009,Water Bottle,Accessories,Alpha Suppliers,Mumbai,71.57,83,148,72,10,2025-12-03,In Transit,5940.31,Stock Sufficient,10,2025-11
+ORD0395,2025-08-08,P002,Wireless Mouse,Electronics,Delta Wholesale,Delhi,295.33,27,35,62,20,2025-08-28,Delivered,7973.91,Reorder Required,20,2025-08
+ORD0396,2025-06-02,P003,Keyboard,Electronics,Bright Trading,Delhi,193.02,31,433,62,10,2025-06-12,Delivered,5983.62,Stock Sufficient,10,2025-06
+ORD0397,2025-10-15,P009,Water Bottle,Accessories,Delta Wholesale,Mumbai,463.25,14,483,106,6,2025-10-21,Delivered,6485.5,Stock Sufficient,6,2025-10
+ORD0398,2025-02-19,P005,Office Chair,Furniture,Alpha Suppliers,Nagpur,504.97,5,92,118,13,2025-03-04,Delivered,2524.85,Reorder Required,13,2025-02
+ORD0399,2025-09-04,P004,Monitor,Electronics,Alpha Suppliers,Bengaluru,501.21,59,422,62,4,2025-09-08,Delivered,29571.39,Stock Sufficient,4,2025-09
+ORD0400,2025-07-16,P004,Monitor,Electronics,Everest Supply,Bengaluru,155.59,26,254,41,5,2025-07-21,Delivered,4045.34,Stock Sufficient,5,2025-07
+ORD0401,2025-07-16,P007,Notebook Pack,Stationery,Delta Wholesale,Delhi,584.45,75,197,102,6,2025-07-22,Delivered,43833.75,Stock Sufficient,6,2025-07
+ORD0402,2025-07-03,P006,Desk,Furniture,Bright Trading,Bengaluru,608.49,33,272,91,16,2025-07-19,Delayed,20080.17,Stock Sufficient,16,2025-07
+ORD0403,2025-05-18,P005,Office Chair,Furniture,Central Distributors,Bengaluru,105.45,49,197,51,5,2025-05-23,Delivered,5167.05,Stock Sufficient,5,2025-05
+ORD0404,2025-01-23,P002,Wireless Mouse,Electronics,Everest Supply,Delhi,160.77,13,376,98,19,2025-02-11,Delivered,2090.01,Stock Sufficient,19,2025-01
+ORD0405,2025-10-25,P002,Wireless Mouse,Electronics,Delta Wholesale,Nagpur,462.03,7,423,86,20,2025-11-14,In Transit,3234.21,Stock Sufficient,20,2025-10
+ORD0406,2025-10-01,P001,Laptop,Electronics,Delta Wholesale,Bengaluru,236.7,59,461,92,19,2025-10-20,Delayed,13965.3,Stock Sufficient,19,2025-10
+ORD0407,2025-07-13,P001,Laptop,Electronics,Delta Wholesale,Mumbai,501.23,44,193,119,5,2025-07-18,Delivered,22054.12,Stock Sufficient,5,2025-07
+ORD0408,2025-03-08,P001,Laptop,Electronics,Central Distributors,Pune,388.66,48,33,34,15,2025-03-23,Delivered,18655.68,Reorder Required,15,2025-03
+ORD0409,2025-07-12,P009,Water Bottle,Accessories,Central Distributors,Pune,479.33,66,98,87,17,2025-07-29,In Transit,31635.78,Stock Sufficient,17,2025-07
+ORD0410,2025-07-26,P008,Pen Set,Stationery,Central Distributors,Nagpur,101.73,61,56,54,20,2025-08-15,Delivered,6205.53,Stock Sufficient,20,2025-07
+ORD0411,2025-10-16,P010,Backpack,Accessories,Delta Wholesale,Pune,401.29,9,95,49,13,2025-10-29,Delivered,3611.61,Stock Sufficient,13,2025-10
+ORD0412,2025-10-01,P009,Water Bottle,Accessories,Central Distributors,Bengaluru,246.54,59,364,70,9,2025-10-10,In Transit,14545.86,Stock Sufficient,9,2025-10
+ORD0413,2025-08-27,P001,Laptop,Electronics,Central Distributors,Pune,70.73,37,392,42,9,2025-09-05,Delivered,2617.01,Stock Sufficient,9,2025-08
+ORD0414,2025-05-04,P002,Wireless Mouse,Electronics,Everest Supply,Pune,183.25,51,472,39,20,2025-05-24,Delivered,9345.75,Stock Sufficient,20,2025-05
+ORD0415,2025-09-27,P001,Laptop,Electronics,Bright Trading,Bengaluru,529.65,77,288,39,19,2025-10-16,Delivered,40783.05,Stock Sufficient,19,2025-09
+ORD0416,2025-11-13,P010,Backpack,Accessories,Central Distributors,Nagpur,603.21,6,466,109,5,2025-11-18,Delivered,3619.26,Stock Sufficient,5,2025-11
+ORD0417,2025-07-02,P010,Backpack,Accessories,Bright Trading,Delhi,344.15,82,102,33,14,2025-07-16,Delivered,28220.3,Stock Sufficient,14,2025-07
+ORD0418,2025-11-10,P008,Pen Set,Stationery,Everest Supply,Delhi,72.53,28,301,114,11,2025-11-21,Delayed,2030.84,Stock Sufficient,11,2025-11
+ORD0419,2025-06-25,P001,Laptop,Electronics,Delta Wholesale,Bengaluru,296.06,46,436,40,17,2025-07-12,Delivered,13618.76,Stock Sufficient,17,2025-06
+ORD0420,2025-03-18,P008,Pen Set,Stationery,Everest Supply,Pune,178.29,15,457,79,8,2025-03-26,Delivered,2674.35,Stock Sufficient,8,2025-03
+ORD0421,2025-02-23,P004,Monitor,Electronics,Central Distributors,Bengaluru,421.96,37,149,112,9,2025-03-04,Delivered,15612.52,Stock Sufficient,9,2025-02
+ORD0422,2025-10-29,P010,Backpack,Accessories,Everest Supply,Bengaluru,425.08,83,271,85,2,2025-10-31,Delivered,35281.64,Stock Sufficient,2,2025-10
+ORD0423,2025-08-16,P006,Desk,Furniture,Alpha Suppliers,Nagpur,397.22,95,91,100,12,2025-08-28,Delivered,37735.9,Reorder Required,12,2025-08
+ORD0424,2025-01-05,P004,Monitor,Electronics,Central Distributors,Pune,306.56,51,262,60,18,2025-01-23,Delivered,15634.56,Stock Sufficient,18,2025-01
+ORD0425,2025-06-24,P002,Wireless Mouse,Electronics,Bright Trading,Nagpur,145.49,97,309,58,19,2025-07-13,Delivered,14112.53,Stock Sufficient,19,2025-06
+ORD0426,2025-06-29,P006,Desk,Furniture,Central Distributors,Nagpur,619.5,64,166,55,6,2025-07-05,Delivered,39648.0,Stock Sufficient,6,2025-06
+ORD0427,2025-01-09,P010,Backpack,Accessories,Bright Trading,Pune,58.91,46,408,85,6,2025-01-15,Delivered,2709.86,Stock Sufficient,6,2025-01
+ORD0428,2025-09-04,P002,Wireless Mouse,Electronics,Central Distributors,Delhi,281.6,60,240,33,6,2025-09-10,Delivered,16896.0,Stock Sufficient,6,2025-09
+ORD0429,2025-08-05,P005,Office Chair,Furniture,Everest Supply,Pune,380.13,2,321,97,3,2025-08-08,In Transit,760.26,Stock Sufficient,3,2025-08
+ORD0430,2025-06-29,P004,Monitor,Electronics,Delta Wholesale,Pune,563.97,69,464,41,5,2025-07-04,Delayed,38913.93,Stock Sufficient,5,2025-06
+ORD0431,2025-01-09,P004,Monitor,Electronics,Everest Supply,Pune,158.72,8,179,30,7,2025-01-16,Delivered,1269.76,Stock Sufficient,7,2025-01
+ORD0432,2025-04-21,P009,Water Bottle,Accessories,Alpha Suppliers,Pune,285.45,45,428,99,6,2025-04-27,In Transit,12845.25,Stock Sufficient,6,2025-04
+ORD0433,2025-08-04,P008,Pen Set,Stationery,Alpha Suppliers,Bengaluru,597.12,30,250,37,19,2025-08-23,Delivered,17913.6,Stock Sufficient,19,2025-08
+ORD0434,2025-11-08,P010,Backpack,Accessories,Everest Supply,Mumbai,447.11,41,263,71,13,2025-11-21,In Transit,18331.51,Stock Sufficient,13,2025-11
+ORD0435,2025-01-11,P005,Office Chair,Furniture,Alpha Suppliers,Mumbai,181.86,61,394,89,4,2025-01-15,Delivered,11093.46,Stock Sufficient,4,2025-01
+ORD0436,2025-10-20,P004,Monitor,Electronics,Everest Supply,Mumbai,511.47,49,47,54,20,2025-11-09,Delivered,25062.03,Reorder Required,20,2025-10
+ORD0437,2025-03-07,P003,Keyboard,Electronics,Everest Supply,Mumbai,590.31,82,178,108,9,2025-03-16,Delayed,48405.42,Stock Sufficient,9,2025-03
+ORD0438,2025-03-17,P004,Monitor,Electronics,Everest Supply,Bengaluru,297.72,57,358,80,13,2025-03-30,Delivered,16970.04,Stock Sufficient,13,2025-03
+ORD0439,2025-04-06,P001,Laptop,Electronics,Bright Trading,Bengaluru,342.9,9,417,109,15,2025-04-21,Delivered,3086.1,Stock Sufficient,15,2025-04
+ORD0440,2025-06-21,P007,Notebook Pack,Stationery,Central Distributors,Pune,167.66,46,128,104,5,2025-06-26,Delivered,7712.36,Stock Sufficient,5,2025-06
+ORD0441,2025-08-25,P008,Pen Set,Stationery,Delta Wholesale,Bengaluru,566.39,57,136,56,18,2025-09-12,In Transit,32284.23,Stock Sufficient,18,2025-08
+ORD0442,2025-08-29,P004,Monitor,Electronics,Delta Wholesale,Nagpur,556.27,66,38,119,20,2025-09-18,Delivered,36713.82,Reorder Required,20,2025-08
+ORD0443,2025-09-26,P003,Keyboard,Electronics,Delta Wholesale,Nagpur,605.44,45,108,65,9,2025-10-05,Delivered,27244.8,Stock Sufficient,9,2025-09
+ORD0444,2025-02-04,P006,Desk,Furniture,Bright Trading,Pune,281.9,84,456,65,17,2025-02-21,Delivered,23679.6,Stock Sufficient,17,2025-02
+ORD0445,2025-06-12,P002,Wireless Mouse,Electronics,Everest Supply,Pune,82.77,89,370,81,13,2025-06-25,Delivered,7366.53,Stock Sufficient,13,2025-06
+ORD0446,2025-07-22,P004,Monitor,Electronics,Central Distributors,Pune,327.85,40,158,82,13,2025-08-04,Delivered,13114.0,Stock Sufficient,13,2025-07
+ORD0447,2025-06-05,P002,Wireless Mouse,Electronics,Everest Supply,Delhi,248.24,74,328,102,17,2025-06-22,In Transit,18369.76,Stock Sufficient,17,2025-06
+ORD0448,2025-02-20,P003,Keyboard,Electronics,Central Distributors,Delhi,490.9,29,183,51,3,2025-02-23,Delivered,14236.1,Stock Sufficient,3,2025-02
+ORD0449,2025-03-26,P002,Wireless Mouse,Electronics,Central Distributors,Nagpur,272.6,94,34,108,11,2025-04-06,Delayed,25624.4,Reorder Required,11,2025-03
+ORD0450,2025-10-16,P005,Office Chair,Furniture,Alpha Suppliers,Bengaluru,59.61,82,472,65,5,2025-10-21,In Transit,4888.02,Stock Sufficient,5,2025-10
+ORD0451,2025-08-16,P009,Water Bottle,Accessories,Central Distributors,Nagpur,535.5,39,281,93,15,2025-08-31,Delivered,20884.5,Stock Sufficient,15,2025-08
+ORD0452,2025-10-22,P006,Desk,Furniture,Bright Trading,Pune,432.11,17,401,117,8,2025-10-30,Delivered,7345.87,Stock Sufficient,8,2025-10
+ORD0453,2025-03-24,P004,Monitor,Electronics,Alpha Suppliers,Nagpur,178.1,86,169,75,18,2025-04-11,Delayed,15316.6,Stock Sufficient,18,2025-03
+ORD0454,2025-01-05,P005,Office Chair,Furniture,Central Distributors,Mumbai,532.54,51,129,61,10,2025-01-15,Delivered,27159.54,Stock Sufficient,10,2025-01
+ORD0455,2025-02-25,P005,Office Chair,Furniture,Delta Wholesale,Bengaluru,123.36,78,84,65,7,2025-03-04,In Transit,9622.08,Stock Sufficient,7,2025-02
+ORD0456,2025-01-01,P009,Water Bottle,Accessories,Bright Trading,Nagpur,243.8,55,278,54,16,2025-01-17,Delivered,13409.0,Stock Sufficient,16,2025-01
+ORD0457,2025-03-01,P008,Pen Set,Stationery,Central Distributors,Pune,390.93,70,494,38,3,2025-03-04,In Transit,27365.1,Stock Sufficient,3,2025-03
+ORD0458,2025-02-27,P006,Desk,Furniture,Delta Wholesale,Bengaluru,517.48,36,92,48,6,2025-03-05,Delivered,18629.28,Stock Sufficient,6,2025-02
+ORD0459,2025-06-14,P008,Pen Set,Stationery,Alpha Suppliers,Bengaluru,481.65,23,268,105,21,2025-07-05,Delivered,11077.95,Stock Sufficient,21,2025-06
+ORD0460,2025-10-19,P006,Desk,Furniture,Delta Wholesale,Bengaluru,466.04,87,265,90,10,2025-10-29,Delivered,40545.48,Stock Sufficient,10,2025-10
+ORD0461,2025-08-04,P005,Office Chair,Furniture,Everest Supply,Delhi,232.62,10,18,36,17,2025-08-21,Delayed,2326.2,Reorder Required,17,2025-08
+ORD0462,2025-05-27,P006,Desk,Furniture,Delta Wholesale,Nagpur,644.51,84,145,44,3,2025-05-30,In Transit,54138.84,Stock Sufficient,3,2025-05
+ORD0463,2025-10-20,P003,Keyboard,Electronics,Alpha Suppliers,Pune,256.38,75,329,88,5,2025-10-25,Delivered,19228.5,Stock Sufficient,5,2025-10
+ORD0464,2025-03-27,P002,Wireless Mouse,Electronics,Alpha Suppliers,Mumbai,103.03,12,50,87,12,2025-04-08,Delivered,1236.36,Reorder Required,12,2025-03
+ORD0465,2025-03-13,P004,Monitor,Electronics,Delta Wholesale,Pune,368.89,68,291,114,17,2025-03-30,Delivered,25084.52,Stock Sufficient,17,2025-03
+ORD0466,2025-10-03,P006,Desk,Furniture,Alpha Suppliers,Mumbai,642.95,74,405,106,16,2025-10-19,Delivered,47578.3,Stock Sufficient,16,2025-10
+ORD0467,2025-07-26,P006,Desk,Furniture,Bright Trading,Mumbai,509.94,68,171,119,19,2025-08-14,Delivered,34675.92,Stock Sufficient,19,2025-07
+ORD0468,2025-01-21,P007,Notebook Pack,Stationery,Central Distributors,Delhi,189.31,12,321,59,11,2025-02-01,Delivered,2271.72,Stock Sufficient,11,2025-01
+ORD0469,2025-03-02,P008,Pen Set,Stationery,Alpha Suppliers,Nagpur,572.68,5,107,92,20,2025-03-22,Delivered,2863.4,Stock Sufficient,20,2025-03
+ORD0470,2025-01-10,P005,Office Chair,Furniture,Central Distributors,Mumbai,404.0,28,131,69,11,2025-01-21,Delayed,11312.0,Stock Sufficient,11,2025-01
+ORD0471,2025-04-05,P008,Pen Set,Stationery,Delta Wholesale,Delhi,623.07,6,487,118,15,2025-04-20,Delivered,3738.42,Stock Sufficient,15,2025-04
+ORD0472,2025-06-03,P001,Laptop,Electronics,Bright Trading,Bengaluru,489.18,81,69,49,6,2025-06-09,Delivered,39623.58,Stock Sufficient,6,2025-06
+ORD0473,2025-06-02,P006,Desk,Furniture,Everest Supply,Delhi,432.33,68,476,88,6,2025-06-08,Delivered,29398.44,Stock Sufficient,6,2025-06
+ORD0474,2025-05-03,P006,Desk,Furniture,Alpha Suppliers,Nagpur,304.13,78,274,69,14,2025-05-17,Delivered,23722.14,Stock Sufficient,14,2025-05
+ORD0475,2025-03-11,P008,Pen Set,Stationery,Central Distributors,Bengaluru,79.17,24,42,99,9,2025-03-20,Delivered,1900.08,Reorder Required,9,2025-03
+ORD0476,2025-05-06,P007,Notebook Pack,Stationery,Central Distributors,Pune,235.71,81,270,98,7,2025-05-13,Delayed,19092.51,Stock Sufficient,7,2025-05
+ORD0477,2025-08-07,P005,Office Chair,Furniture,Central Distributors,Nagpur,319.32,75,490,67,21,2025-08-28,Delivered,23949.0,Stock Sufficient,21,2025-08
+ORD0478,2025-04-15,P003,Keyboard,Electronics,Alpha Suppliers,Mumbai,115.55,42,422,66,12,2025-04-27,Delivered,4853.1,Stock Sufficient,12,2025-04
+ORD0479,2025-11-04,P003,Keyboard,Electronics,Alpha Suppliers,Delhi,319.22,62,13,31,6,2025-11-10,Delivered,19791.64,Reorder Required,6,2025-11
+ORD0480,2025-02-09,P010,Backpack,Accessories,Bright Trading,Nagpur,284.8,28,168,77,19,2025-02-28,Delivered,7974.4,Stock Sufficient,19,2025-02
+ORD0481,2025-02-23,P002,Wireless Mouse,Electronics,Alpha Suppliers,Pune,240.74,55,237,79,5,2025-02-28,Delivered,13240.7,Stock Sufficient,5,2025-02
+ORD0482,2025-01-08,P005,Office Chair,Furniture,Everest Supply,Pune,117.38,11,100,43,11,2025-01-19,Delayed,1291.18,Stock Sufficient,11,2025-01
+ORD0483,2025-07-23,P006,Desk,Furniture,Delta Wholesale,Mumbai,93.95,98,199,117,14,2025-08-06,Delivered,9207.1,Stock Sufficient,14,2025-07
+ORD0484,2025-07-25,P009,Water Bottle,Accessories,Central Distributors,Nagpur,608.06,39,157,43,13,2025-08-07,Delayed,23714.34,Stock Sufficient,13,2025-07
+ORD0485,2025-05-06,P005,Office Chair,Furniture,Delta Wholesale,Pune,75.14,96,206,113,15,2025-05-21,Delivered,7213.44,Stock Sufficient,15,2025-05
+ORD0486,2025-08-21,P007,Notebook Pack,Stationery,Alpha Suppliers,Mumbai,450.84,53,63,71,19,2025-09-09,Delivered,23894.52,Reorder Required,19,2025-08
+ORD0487,2025-03-22,P009,Water Bottle,Accessories,Everest Supply,Bengaluru,472.41,4,390,119,7,2025-03-29,Delivered,1889.64,Stock Sufficient,7,2025-03
+ORD0488,2025-02-23,P009,Water Bottle,Accessories,Delta Wholesale,Delhi,399.77,6,131,91,4,2025-02-27,Delivered,2398.62,Stock Sufficient,4,2025-02
+ORD0489,2025-05-01,P005,Office Chair,Furniture,Delta Wholesale,Mumbai,166.66,59,457,80,8,2025-05-09,In Transit,9832.94,Stock Sufficient,8,2025-05
+ORD0490,2025-08-09,P010,Backpack,Accessories,Central Distributors,Delhi,92.39,32,457,52,17,2025-08-26,Delivered,2956.48,Stock Sufficient,17,2025-08
+ORD0491,2025-11-22,P002,Wireless Mouse,Electronics,Bright Trading,Nagpur,142.87,81,333,55,18,2025-12-10,Delivered,11572.47,Stock Sufficient,18,2025-11
+ORD0492,2025-04-18,P002,Wireless Mouse,Electronics,Delta Wholesale,Nagpur,573.93,95,465,43,12,2025-04-30,In Transit,54523.35,Stock Sufficient,12,2025-04
+ORD0493,2025-02-18,P002,Wireless Mouse,Electronics,Everest Supply,Delhi,245.19,52,345,44,11,2025-03-01,Delivered,12749.88,Stock Sufficient,11,2025-02
+ORD0494,2025-03-23,P004,Monitor,Electronics,Everest Supply,Nagpur,631.57,79,456,39,15,2025-04-07,Delivered,49894.03,Stock Sufficient,15,2025-03
+ORD0495,2025-03-26,P002,Wireless Mouse,Electronics,Central Distributors,Pune,212.91,32,83,81,20,2025-04-15,Delivered,6813.12,Stock Sufficient,20,2025-03
+ORD0496,2025-06-04,P003,Keyboard,Electronics,Delta Wholesale,Pune,607.66,13,467,75,5,2025-06-09,In Transit,7899.58,Stock Sufficient,5,2025-06
+ORD0497,2025-08-04,P002,Wireless Mouse,Electronics,Delta Wholesale,Pune,573.81,71,91,85,15,2025-08-19,Delivered,40740.51,Stock Sufficient,15,2025-08
+ORD0498,2025-02-02,P008,Pen Set,Stationery,Delta Wholesale,Nagpur,187.19,7,251,35,16,2025-02-18,Delivered,1310.33,Stock Sufficient,16,2025-02
+ORD0499,2025-02-22,P010,Backpack,Accessories,Delta Wholesale,Delhi,541.35,79,74,57,6,2025-02-28,Delivered,42766.65,Stock Sufficient,6,2025-02
+ORD0500,2025-07-05,P009,Water Bottle,Accessories,Central Distributors,Bengaluru,168.15,65,427,118,2,2025-07-07,Delivered,10929.75,Stock Sufficient,2,2025-07
