@@ -43,8 +43,9 @@ for:
 > If you upload the editable Power BI report, add the `.pbix` file to
 > the `powerbi/` folder as well.
 
-![Supply Chain & Inventory
-Dashboard](dashboard/Supply_Chain_Dashboard.png)
+## Dashboard Preview
+![Supply Chain & Inventory Dashboard](<Supply Chain & Inventory DashBoard.png>)
+
 
 ## Dataset
 
